@@ -42,7 +42,7 @@ All spilltilstand, alle stemmer, tidtakere og poeng ligger på serveren (`src/`)
 
 - **Klassens mafia:** vinnerlaget får 3 poeng, +1 til de som overlevde.
 - **Varm potet:** hver gang noen er ute, får alle som fortsatt er med +1. Vinneren får +3 ekstra.
-- **Siste svar vinner:** reglene vises i 15 sekunder før start. Svar fra ordlisten (`src/games/wordpools.js`, 10 kategorier) gir 10 (vanlig), 50 (midt på treet) eller 75 (ganske nisje). Ett hemmelig, kjempe nisje svar per runde gir 100. Det siste unike svaret før tiden går ut gir +20. Svar som ikke står i ordlisten, vurderer spillerne selv: godkjent gir 10, underkjent 0. Like svar (uten mellomrom, uavhengig av store/små bokstaver, eller samme oppføring i ordlisten) avvises.
+- **Siste svar vinner:** reglene vises i 15 sekunder før start. Svar fra ordlisten (`src/games/pools/`, 10 kategorier, én fil per kategori) gir 10 (vanlig), 50 (midt på treet) eller 75 (ganske nisje). Ett hemmelig, kjempe nisje svar per runde gir 100. Det siste unike svaret før tiden går ut gir +20. Svar som ikke står i ordlisten, vurderer spillerne selv: godkjent gir 10, underkjent 0. Like svar (uten mellomrom, uavhengig av store/små bokstaver, eller samme oppføring i ordlisten) avvises.
 
 Lobbyen viser totalpoeng for alle spill i rommet.
 
@@ -57,7 +57,8 @@ src/games/base.js      Felles fase- og tidtakerlogikk
 src/games/mafia.js     Klassens mafia
 src/games/hotPotato.js Varm potet
 src/games/lastAnswer.js Siste svar vinner
-src/games/wordpools.js Kategorier og ordlister med nisjenivå
+src/games/wordpools.js Oppslag og nisjenivå for svar
+src/games/pools/       Ordlistene, én fil per kategori
 views/                 EJS-maler (forside og rom)
 public/                CSS og klientskript
 test/                  Integrasjonstester

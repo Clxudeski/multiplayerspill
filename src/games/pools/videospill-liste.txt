@@ -1,0 +1,3449 @@
+Pong
+Spacewar!
+Computer Space
+Galaxy Game
+The Oregon Trail
+Hunt the Wumpus
+Colossal Cave Adventure
+Zork
+Zork II
+Zork III
+Adventure
+Haunted House
+Combat
+Adventureland
+Mystery House
+Wizard and the Princess
+Rogue
+NetHack
+Moria
+Angband
+Ultima
+Ultima II
+Ultima III: Exodus
+Ultima IV: Quest of the Avatar
+Ultima V: Warriors of Destiny
+Ultima VI: The False Prophet
+Ultima VII: The Black Gate
+Ultima VIII: Pagan
+Ultima IX: Ascension
+Akalabeth: World of Doom
+Wizardry: Proving Grounds of the Mad Overlord
+Wizardry II: The Knight of Diamonds
+Wizardry III: Legacy of Llylgamyn
+Wizardry IV: The Return of Werdna
+Wizardry V: Heart of the Maelstrom
+Might and Magic
+Might and Magic II: Gates to Another World
+Might and Magic III: Isles of Terra
+Might and Magic IV: Clouds of Xeen
+Might and Magic V: Darkside of Xeen
+The Bard’s Tale
+The Bard’s Tale II: The Destiny Knight
+The Bard’s Tale III: Thief of Fate
+Dungeon Master
+Chaos Strikes Back
+Eye of the Beholder
+Eye of the Beholder II: The Legend of Darkmoon
+Eye of the Beholder III: Assault on Myth Drannor
+Pool of Radiance
+Curse of the Azure Bonds
+Secret of the Silver Blades
+Pools of Darkness
+Wasteland
+Fallout
+Fallout 2
+Fallout 3
+Fallout: New Vegas
+Fallout 4
+Fallout 76
+The Elder Scrolls: Arena
+The Elder Scrolls II: Daggerfall
+The Elder Scrolls III: Morrowind
+The Elder Scrolls IV: Oblivion
+The Elder Scrolls V: Skyrim
+The Elder Scrolls Online
+The Legend of Zelda
+Zelda II: The Adventure of Link
+The Legend of Zelda: A Link to the Past
+The Legend of Zelda: Link’s Awakening
+The Legend of Zelda: Ocarina of Time
+The Legend of Zelda: Majora’s Mask
+The Legend of Zelda: Oracle of Seasons
+The Legend of Zelda: Oracle of Ages
+The Legend of Zelda: The Wind Waker
+The Legend of Zelda: Four Swords Adventures
+The Legend of Zelda: The Minish Cap
+The Legend of Zelda: Twilight Princess
+The Legend of Zelda: Phantom Hourglass
+The Legend of Zelda: Spirit Tracks
+The Legend of Zelda: Skyward Sword
+The Legend of Zelda: A Link Between Worlds
+The Legend of Zelda: Tri Force Heroes
+The Legend of Zelda: Breath of the Wild
+The Legend of Zelda: Tears of the Kingdom
+Hyrule Warriors
+Hyrule Warriors: Age of Calamity
+Super Mario Bros.
+Super Mario Bros. 2
+Super Mario Bros. 3
+Super Mario World
+Super Mario 64
+Super Mario Sunshine
+Super Mario Galaxy
+Super Mario Galaxy 2
+Super Mario 3D Land
+Super Mario 3D World
+Super Mario Odyssey
+Super Mario Wonder
+New Super Mario Bros.
+New Super Mario Bros. Wii
+New Super Mario Bros. 2
+New Super Mario Bros. U
+Super Mario Maker
+Super Mario Maker 2
+Super Mario Land
+Super Mario Land 2: 6 Golden Coins
+Wario Land: Super Mario Land 3
+Super Mario RPG
+Paper Mario
+Paper Mario: The Thousand-Year Door
+Super Paper Mario
+Paper Mario: Sticker Star
+Paper Mario: Color Splash
+Paper Mario: The Origami King
+Mario & Luigi: Superstar Saga
+Mario & Luigi: Partners in Time
+Mario & Luigi: Bowser’s Inside Story
+Mario & Luigi: Dream Team
+Mario & Luigi: Paper Jam
+Mario Kart 64
+Mario Kart: Super Circuit
+Mario Kart: Double Dash!!
+Mario Kart DS
+Mario Kart Wii
+Mario Kart 7
+Mario Kart 8
+Mario Kart 8 Deluxe
+Mario Party
+Mario Party 2
+Mario Party 3
+Mario Party 4
+Mario Party 5
+Mario Party 6
+Mario Party 7
+Mario Party 8
+Mario Party 9
+Mario Party 10
+Super Mario Party
+Superstars
+Jamboree
+Donkey Kong
+Donkey Kong Jr.
+Donkey Kong 3
+Donkey Kong Country
+Donkey Kong Country 2: Diddy’s Kong Quest
+Donkey Kong Country 3: Dixie Kong’s Double Trouble!
+Donkey Kong 64
+Donkey Kong Country Returns
+Donkey Kong Country: Tropical Freeze
+Diddy Kong Racing
+Yoshi’s Island
+Yoshi’s Story
+Yoshi’s Woolly World
+Yoshi’s Crafted World
+Kirby’s Dream Land
+Kirby’s Adventure
+Kirby Super Star
+Kirby 64: The Crystal Shards
+Kirby: Nightmare in Dream Land
+Kirby & the Amazing Mirror
+Kirby: Canvas Curse
+Kirby’s Epic Yarn
+Kirby: Return to Dream Land
+Kirby: Triple Deluxe
+Kirby: Planet Robobot
+Kirby Star Allies
+Kirby and the Forgotten Land
+Metroid
+Metroid II: Return of Samus
+Super Metroid
+Metroid Fusion
+Metroid: Zero Mission
+Metroid Prime
+Metroid Prime 2: Echoes
+Metroid Prime 3: Corruption
+Metroid: Other M
+Metroid Dread
+F-Zero
+F-Zero X
+F-Zero GX
+Star Fox
+Star Fox 64
+Star Fox Adventures
+Star Fox Assault
+Star Fox Zero
+EarthBound
+Mother
+Mother 3
+Ice Climber
+Kid Icarus
+Kid Icarus: Uprising
+Punch-Out!!
+Super Punch-Out!!
+Excitebike
+Pilotwings
+Pilotwings 64
+Wave Race 64
+1080° Snowboarding
+Nintendogs
+Brain Age
+Animal Crossing
+Animal Crossing: Wild World
+Animal Crossing: City Folk
+Animal Crossing: New Leaf
+Animal Crossing: New Horizons
+Pikmin
+Pikmin 2
+Pikmin 3
+Pikmin 4
+Pokémon Red
+Pokémon Blue
+Pokémon Yellow
+Pokémon Gold
+Pokémon Silver
+Pokémon Crystal
+Pokémon Ruby
+Pokémon Sapphire
+Pokémon Emerald
+Pokémon FireRed
+Pokémon LeafGreen
+Pokémon Diamond
+Pokémon Pearl
+Pokémon Platinum
+Pokémon HeartGold
+Pokémon SoulSilver
+Pokémon Black
+Pokémon White
+Pokémon Black 2
+Pokémon White 2
+Pokémon X
+Pokémon Y
+Pokémon Omega Ruby
+Pokémon Alpha Sapphire
+Pokémon Sun
+Pokémon Moon
+Pokémon Ultra Sun
+Pokémon Ultra Moon
+Pokémon Sword
+Pokémon Shield
+Pokémon Scarlet
+Pokémon Violet
+Pokémon Legends: Arceus
+Pokémon Legends: Z-A
+Pokémon Snap
+New Pokémon Snap
+Pokémon Stadium
+Pokémon Stadium 2
+Pokémon Colosseum
+Pokémon XD: Gale of Darkness
+Pokémon Mystery Dungeon: Red Rescue Team
+Pokémon Mystery Dungeon: Blue Rescue Team
+Pokémon Mystery Dungeon: Explorers of Time
+Pokémon Mystery Dungeon: Explorers of Darkness
+Pokémon Mystery Dungeon: Explorers of Sky
+Pokémon Conquest
+Pokémon Pinball
+Pokémon Pinball: Ruby & Sapphire
+Pokémon Puzzle League
+Pokémon Trading Card Game
+Pokémon Café ReMix
+Pokémon Unite
+Pokémon Go
+Pokémon Quest
+Pokémon Sleep
+Pokémon Rumble
+Pokémon Rumble Blast
+Pokémon Rumble U
+Pokémon Shuffle
+Pokémon Battle Revolution
+Pokémon Ranger
+Pokémon Ranger: Shadows of Almia
+Pokémon Ranger: Guardian Signs
+Pokémon Dash
+Pokémon Art Academy
+Pokémon Masters EX
+Pokémon Tetris
+Sonic the Hedgehog
+Sonic the Hedgehog 2
+Sonic the Hedgehog 3
+Sonic & Knuckles
+Sonic CD
+Sonic Adventure
+Sonic Adventure 2
+Sonic Heroes
+Sonic the Hedgehog (2006)
+Sonic Unleashed
+Sonic Colors
+Sonic Generations
+Sonic Lost World
+Sonic Forces
+Sonic Frontiers
+Sonic Superstars
+Sonic Mania
+Sonic Mania Plus
+Sonic 3D Blast
+Sonic Chaos
+Sonic Triple Trouble
+Sonic Blast
+Sonic Rush
+Sonic Rush Adventure
+Sonic Rivals
+Sonic Rivals 2
+Sonic Advance
+Sonic Advance 2
+Sonic Advance 3
+Sonic Battle
+Shadow the Hedgehog
+Knuckles’ Chaotix
+Tails Adventure
+Tails’ Skypatrol
+Dr. Robotnik’s Mean Bean Machine
+Sonic Spinball
+Sonic R
+Sonic Drift
+Sonic Drift 2
+Sonic Riders
+Sonic Riders: Zero Gravity
+Sonic Free Riders
+Sonic and the Secret Rings
+Sonic and the Black Knight
+Sonic Boom: Rise of Lyric
+Sonic Boom: Shattered Crystal
+Sonic Boom: Fire & Ice
+Sonic the Hedgehog 4: Episode I
+Sonic the Hedgehog 4: Episode II
+Sonic Forces: Speed Battle
+SegaSonic the Hedgehog
+Sonic Shuffle
+Sonic Chronicles: The Dark Brotherhood
+Sonic Dash
+Sonic Dash 2: Sonic Boom
+Sonic the Hedgehog Pocket Adventure
+Sonic Jump
+Sonic Jump Fever
+Sonic at the Olympic Games
+Streets of Rage
+Streets of Rage 2
+Streets of Rage 3
+Streets of Rage 4
+Golden Axe
+Golden Axe II
+Golden Axe III
+Altered Beast
+Shinobi
+The Revenge of Shinobi
+Shinobi III: Return of the Ninja Master
+Shadow Dancer
+Alex Kidd in Miracle World
+Alex Kidd in the Enchanted Castle
+Phantasy Star
+Phantasy Star II
+Phantasy Star III: Generations of Doom
+Phantasy Star IV
+Phantasy Star Online
+Phantasy Star Online 2
+NiGHTS into Dreams
+Burning Rangers
+Ecco the Dolphin
+Ecco: The Tides of Time
+Space Harrier
+Out Run
+After Burner
+Virtua Fighter
+Virtua Fighter 2
+Virtua Fighter 3
+Virtua Fighter 4
+Virtua Fighter 5
+Daytona USA
+Sega Rally Championship
+Crazy Taxi
+Jet Set Radio
+Jet Set Radio Future
+Skies of Arcadia
+Panzer Dragoon
+Panzer Dragoon II Zwei
+Panzer Dragoon Saga
+Panzer Dragoon Orta
+The House of the Dead
+The House of the Dead 2
+The House of the Dead 3
+The House of the Dead 4
+The Typing of the Dead
+Yakuza
+Yakuza 2
+Yakuza 3
+Yakuza 4
+Yakuza 5
+Yakuza 6: The Song of Life
+Yakuza 0
+Yakuza: Like a Dragon
+Like a Dragon: Infinite Wealth
+Judgment
+Lost Judgment
+Shenmue
+Shenmue II
+Shenmue III
+Total War: Shogun
+Total War: Medieval
+Rome: Total War
+Medieval II: Total War
+Empire: Total War
+Napoleon: Total War
+Total War: Shogun 2
+Total War: Rome II
+Total War: Attila
+Total War: Warhammer
+Total War: Warhammer II
+Total War: Warhammer III
+Total War: Three Kingdoms
+Total War: Pharaoh
+Virtua Tennis
+Virtua Tennis 2
+Virtua Tennis 3
+Virtua Tennis 4
+Mario & Sonic at the Olympic Games
+Puyo Puyo
+Puyo Puyo Tetris
+Puyo Puyo Tetris 2
+Columns
+ChuChu Rocket!
+Samba de Amigo
+Space Channel 5
+Space Channel 5: Part 2
+Rez
+Rez Infinite
+Lumines
+Hatsune Miku: Project DIVA
+Hatsune Miku: Project DIVA 2nd
+Hatsune Miku: Project DIVA F
+Hatsune Miku: Project DIVA X
+Hatsune Miku: Mega Mix
+Persona
+Persona 2: Innocent Sin
+Persona 2: Eternal Punishment
+Persona 3
+Persona 3 FES
+Persona 3 Portable
+Persona 3 Reload
+Persona 4
+Persona 4 Golden
+Persona 5
+Persona 5 Royal
+Persona 5 Strikers
+Persona 5 Tactica
+Shin Megami Tensei
+Shin Megami Tensei II
+Shin Megami Tensei III: Nocturne
+Shin Megami Tensei IV
+Shin Megami Tensei IV: Apocalypse
+Shin Megami Tensei V
+Digital Devil Saga
+Digital Devil Saga 2
+Devil Summoner: Soul Hackers
+Soul Hackers 2
+Catherine
+Catherine: Full Body
+Etrian Odyssey
+Etrian Odyssey II: Heroes of Lagaard
+Etrian Odyssey III: The Drowned City
+Etrian Odyssey IV: Legends of the Titan
+Etrian Odyssey V: Beyond the Myth
+Etrian Odyssey Nexus
+Radiant Historia
+Radiant Historia: Perfect Chronology
+Metaphor: ReFantazio
+Dragon Quest
+Dragon Quest II
+Dragon Quest III
+Dragon Quest IV
+Dragon Quest V
+Dragon Quest VI
+Dragon Quest VII
+Dragon Quest VIII
+Dragon Quest IX
+Dragon Quest X
+Dragon Quest XI
+Dragon Quest Builders
+Dragon Quest Builders 2
+Dragon Quest Heroes
+Dragon Quest Heroes II
+Dragon Quest Monsters
+Dragon Quest Monsters 2
+Dragon Quest Monsters: Joker
+Dragon Quest Monsters: Joker 2
+Dragon Quest Monsters: The Dark Prince
+Chrono Trigger
+Chrono Cross
+Xenogears
+Xenosaga Episode I: Der Wille zur Macht
+Xenosaga Episode II: Jenseits von Gut und Böse
+Xenosaga Episode III: Also sprach Zarathustra
+Xenoblade Chronicles
+Xenoblade Chronicles X
+Xenoblade Chronicles 2
+Xenoblade Chronicles 3
+Final Fantasy
+Final Fantasy II
+Final Fantasy III
+Final Fantasy IV
+Final Fantasy V
+Final Fantasy VI
+Final Fantasy VII
+Final Fantasy VIII
+Final Fantasy IX
+Final Fantasy X
+Final Fantasy X-2
+Final Fantasy XI
+Final Fantasy XII
+Final Fantasy XIII
+Final Fantasy XIII-2
+Lightning Returns: Final Fantasy XIII
+Final Fantasy XIV
+Final Fantasy XV
+Final Fantasy XVI
+Final Fantasy VII Remake
+Final Fantasy VII Rebirth
+Crisis Core: Final Fantasy VII
+Dirge of Cerberus: Final Fantasy VII
+Final Fantasy Tactics
+Final Fantasy Tactics Advance
+Final Fantasy Tactics A2
+Final Fantasy Type-0
+World of Final Fantasy
+Stranger of Paradise: Final Fantasy Origin
+Dissidia Final Fantasy
+Dissidia 012 Final Fantasy
+Theatrhythm Final Fantasy
+Theatrhythm Final Bar Line
+Kingdom Hearts
+Kingdom Hearts II
+Kingdom Hearts III
+Kingdom Hearts: Chain of Memories
+Kingdom Hearts: Birth by Sleep
+Kingdom Hearts 358/2 Days
+Kingdom Hearts: Dream Drop Distance
+Kingdom Hearts: Melody of Memory
+Secret of Mana
+Trials of Mana
+Legend of Mana
+Visions of Mana
+SaGa Frontier
+Romancing SaGa
+Romancing SaGa 2
+Romancing SaGa 3
+SaGa Scarlet Grace
+The Last Remnant
+Star Ocean
+Star Ocean: The Second Story
+Star Ocean: Till the End of Time
+Star Ocean: The Last Hope
+Star Ocean: The Divine Force
+Valkyrie Profile
+Valkyrie Profile 2: Silmeria
+Valkyrie Elysium
+Nier
+Nier: Automata
+Nier Replicant
+Drakengard
+Drakengard 2
+Drakengard 3
+The World Ends with You
+NEO: The World Ends with You
+Bravely Default
+Bravely Second: End Layer
+Bravely Default II
+Octopath Traveler
+Octopath Traveler II
+Triangle Strategy
+Live A Live
+Tactics Ogre
+Tactics Ogre: Let Us Cling Together
+Ogre Battle: The March of the Black Queen
+Fire Emblem: Shadow Dragon and the Blade of Light
+Fire Emblem Gaiden
+Fire Emblem: Mystery of the Emblem
+Fire Emblem: Genealogy of the Holy War
+Fire Emblem: Thracia 776
+Fire Emblem: The Binding Blade
+Fire Emblem: The Blazing Blade
+Fire Emblem: The Sacred Stones
+Fire Emblem: Path of Radiance
+Fire Emblem: Radiant Dawn
+Fire Emblem: Shadow Dragon
+Fire Emblem: New Mystery of the Emblem
+Fire Emblem Awakening
+Fire Emblem Fates
+Fire Emblem Echoes: Shadows of Valentia
+Fire Emblem: Three Houses
+Fire Emblem Engage
+Advance Wars
+Advance Wars 2: Black Hole Rising
+Advance Wars: Dual Strike
+Advance Wars: Days of Ruin
+WarioWare
+WarioWare Inc.: Mega Microgames!
+WarioWare: Twisted!
+WarioWare: Touched!
+WarioWare: Smooth Moves
+WarioWare: D.I.Y.
+WarioWare Gold
+WarioWare: Get It Together!
+WarioWare: Move It!
+Professor Layton and the Curious Village
+Professor Layton and the Diabolical Box
+Professor Layton and the Unwound Future
+Professor Layton and the Last Specter
+Professor Layton vs. Phoenix Wright: Ace Attorney
+Layton’s Mystery Journey
+Phoenix Wright: Ace Attorney
+Justice for All
+Trials and Tribulations
+Apollo Justice: Ace Attorney
+Ace Attorney Investigations: Miles Edgeworth
+Ace Attorney Investigations 2
+Dual Destinies
+Spirit of Justice
+The Great Ace Attorney Chronicles
+Ghost Trick: Phantom Detective
+Danganronpa: Trigger Happy Havoc
+Danganronpa 2: Goodbye Despair
+Danganronpa V3: Killing Harmony
+Zero Escape: Nine Hours Nine Persons Nine Doors
+Zero Escape: Virtue’s Last Reward
+Zero Escape: Zero Time Dilemma
+AI: The Somnium Files
+AI: The Somnium Files – nirvanA Initiative
+13 Sentinels: Aegis Rim
+999: Nine Hours Nine Persons Nine Doors
+Steins;Gate
+Steins;Gate 0
+Robotics;Notes
+Chaos;Child
+Higurashi When They Cry
+Umineko When They Cry
+Clannad
+Little Busters!
+Fate/stay night
+Fate/Grand Order
+Tsukihime
+The House in Fata Morgana
+VA-11 Hall-A
+Coffee Talk
+Coffee Talk Episode 2: Hibiscus & Butterfly
+Doki Doki Literature Club!
+Hatoful Boyfriend
+Saya no Uta
+The Silver Case
+428: Shibuya Scramble
+The Centennial Case: A Shijima Story
+Disco Elysium
+Planescape: Torment
+Torment: Tides of Numenera
+Baldur’s Gate
+Baldur’s Gate II: Shadows of Amn
+Baldur’s Gate: Dark Alliance
+Baldur’s Gate 3
+Icewind Dale
+Icewind Dale II
+Neverwinter Nights
+Neverwinter Nights 2
+Divinity: Original Sin
+Divinity: Original Sin 2
+Divinity: Dragon Commander
+Divine Divinity
+Beyond Divinity
+Dragon Age: Origins
+Dragon Age II
+Dragon Age: Inquisition
+Dragon Age: The Veilguard
+Mass Effect
+Mass Effect 2
+Mass Effect 3
+Mass Effect: Andromeda
+Star Wars: Knights of the Old Republic
+Star Wars: Knights of the Old Republic II
+Star Wars: The Old Republic
+Star Wars Jedi: Fallen Order
+Star Wars Jedi: Survivor
+Star Wars: Republic Commando
+Star Wars: Rogue Squadron
+Star Wars: Rogue Squadron II: Rogue Leader
+Star Wars: Battlefront
+Star Wars: Battlefront II
+Star Wars: Dark Forces
+Star Wars: Jedi Knight
+Star Wars: Jedi Knight II: Jedi Outcast
+Star Wars Jedi Knight: Jedi Academy
+Star Wars: The Force Unleashed
+Star Wars: The Force Unleashed II
+Star Wars: Squadrons
+Star Wars: Empire at War
+Star Wars: Galactic Battlegrounds
+Star Wars: TIE Fighter
+Star Wars: X-Wing
+Star Wars: X-Wing vs. TIE Fighter
+Star Wars: Bounty Hunter
+Star Wars: Shadows of the Empire
+Star Wars: The Clone Wars
+Star Wars: Republic Heroes
+Star Wars: Racer
+Star Wars: Episode I Racer
+Star Wars: Masters of Teräs Käsi
+Star Wars: Galactic Racer
+The Witcher
+The Witcher 2: Assassins of Kings
+The Witcher 3: Wild Hunt
+Thronebreaker: The Witcher Tales
+Cyberpunk 2077
+Cyberpunk 2077: Phantom Liberty
+Kingdom Come: Deliverance
+Kingdom Come: Deliverance II
+Mount & Blade
+Mount & Blade: Warband
+Mount & Blade II: Bannerlord
+Gothic
+Gothic II
+Gothic 3
+Risen
+Risen 2: Dark Waters
+Risen 3: Titan Lords
+ELEX
+ELEX II
+Two Worlds
+Two Worlds II
+The Technomancer
+GreedFall
+GreedFall II: The Dying World
+Outward
+Outward 2
+Fable
+Fable II
+Fable III
+Fable Anniversary
+Black & White
+Black & White 2
+Overlord
+Overlord II
+Dungeon Keeper
+Dungeon Keeper 2
+Majesty
+Majesty 2
+Heroes of Might and Magic
+Heroes of Might and Magic II
+Heroes of Might and Magic III
+Heroes of Might and Magic IV
+Heroes of Might and Magic V
+Heroes of Might and Magic VI
+Heroes of Might and Magic VII
+Might & Magic: Clash of Heroes
+King’s Bounty
+King’s Bounty: The Legend
+King’s Bounty II
+Disciples: Sacred Lands
+Disciples II
+Disciples III
+Age of Wonders
+Age of Wonders II
+Age of Wonders III
+Age of Wonders 4
+SpellForce
+SpellForce 2
+SpellForce 3
+Warcraft: Orcs & Humans
+Warcraft II: Tides of Darkness
+Warcraft III: Reign of Chaos
+Warcraft III: The Frozen Throne
+World of Warcraft
+World of Warcraft: The Burning Crusade
+World of Warcraft: Wrath of the Lich King
+World of Warcraft: Cataclysm
+World of Warcraft: Mists of Pandaria
+World of Warcraft: Warlords of Draenor
+World of Warcraft: Legion
+World of Warcraft: Battle for Azeroth
+World of Warcraft: Shadowlands
+World of Warcraft: Dragonflight
+World of Warcraft: The War Within
+StarCraft
+StarCraft: Brood War
+StarCraft II: Wings of Liberty
+StarCraft II: Heart of the Swarm
+StarCraft II: Legacy of the Void
+StarCraft: Remastered
+Diablo
+Diablo II
+Diablo II: Lord of Destruction
+Diablo III
+Diablo III: Reaper of Souls
+Diablo IV
+Diablo Immortal
+Heroes of the Storm
+Hearthstone
+Overwatch
+Overwatch 2
+Warcraft Rumble
+Command & Conquer
+Command & Conquer: Red Alert
+Command & Conquer: Tiberian Sun
+Command & Conquer: Red Alert 2
+Command & Conquer: Generals
+Command & Conquer 3: Tiberium Wars
+Command & Conquer: Red Alert 3
+Command & Conquer 4: Tiberian Twilight
+Dune II
+Dune 2000
+Emperor: Battle for Dune
+Age of Empires
+Age of Empires II
+Age of Empires III
+Age of Empires IV
+Age of Mythology
+Age of Mythology: Retold
+Rise of Nations
+Rise of Legends
+Empire Earth
+Empire Earth II
+Empire Earth III
+Stronghold
+Stronghold Crusader
+Stronghold 2
+Stronghold Legends
+Stronghold 3
+Stronghold: Warlords
+Total Annihilation
+Supreme Commander
+Supreme Commander 2
+Planetary Annihilation
+Beyond All Reason
+Homeworld
+Homeworld 2
+Homeworld: Deserts of Kharak
+Homeworld 3
+Sins of a Solar Empire
+Sins of a Solar Empire II
+Galactic Civilizations
+Galactic Civilizations II
+Galactic Civilizations III
+Galactic Civilizations IV
+Master of Orion
+Master of Orion II
+Master of Orion III
+Stellaris
+Endless Space
+Endless Space 2
+Endless Legend
+Distant Worlds
+Distant Worlds 2
+Civilization
+Civilization II
+Civilization III
+Civilization IV
+Civilization V
+Civilization VI
+Civilization VII
+Sid Meier’s Alpha Centauri
+Colonization
+Beyond Earth
+Humankind
+Old World
+Europa Universalis
+Europa Universalis II
+Europa Universalis III
+Europa Universalis IV
+Europa Universalis V
+Crusader Kings
+Crusader Kings II
+Crusader Kings III
+Hearts of Iron
+Hearts of Iron II
+Hearts of Iron III
+Hearts of Iron IV
+Victoria
+Victoria II
+Victoria 3
+Imperator: Rome
+Company of Heroes
+Company of Heroes 2
+Company of Heroes 3
+Dawn of War
+Dawn of War II
+Dawn of War III
+Warhammer 40,000: Mechanicus
+Warhammer 40,000: Chaos Gate – Daemonhunters
+Warhammer 40,000: Space Marine
+Warhammer 40,000: Space Marine 2
+Warhammer 40,000: Boltgun
+Warhammer 40,000: Darktide
+Warhammer: Vermintide
+Warhammer: Vermintide 2
+Warhammer: Chaosbane
+Warhammer: Mark of Chaos
+Warhammer: Age of Sigmar – Storm Ground
+Battlefleet Gothic: Armada
+Battlefleet Gothic: Armada 2
+Blood Bowl
+Blood Bowl 2
+Blood Bowl 3
+Mordheim: City of the Damned
+Necromunda: Hired Gun
+Necromunda: Underhive Wars
+Gears of War
+Gears of War 2
+Gears of War 3
+Gears of War: Judgment
+Gears of War 4
+Gears 5
+Gears Tactics
+Halo: Combat Evolved
+Halo 2
+Halo 3
+Halo 3: ODST
+Halo: Reach
+Halo 4
+Halo 5: Guardians
+Halo Infinite
+Halo Wars
+Halo Wars 2
+Halo: Spartan Assault
+Halo: Spartan Strike
+Halo: Fireteam Raven
+Halo: The Master Chief Collection
+Destiny
+Destiny 2
+Marathon
+Marathon 2: Durandal
+Marathon Infinity
+Doom
+Doom II
+Doom 3
+Doom (2016)
+Doom Eternal
+Doom 64
+Quake
+Quake II
+Quake III Arena
+Quake 4
+Quake Champions
+Wolfenstein 3D
+Return to Castle Wolfenstein
+Wolfenstein: Enemy Territory
+Wolfenstein
+Wolfenstein: The New Order
+Wolfenstein: The Old Blood
+Wolfenstein II: The New Colossus
+Wolfenstein: Youngblood
+Heretic
+Hexen
+Hexen II
+Strife
+Rage
+Rage 2
+Prey
+Prey (2017)
+Dishonored
+Dishonored 2
+Dishonored: Death of the Outsider
+Deathloop
+Redfall
+BioShock
+BioShock 2
+BioShock Infinite
+System Shock
+System Shock 2
+System Shock (2023)
+Thief: The Dark Project
+Thief II: The Metal Age
+Thief: Deadly Shadows
+Thief (2014)
+Deus Ex
+Deus Ex: Invisible War
+Deus Ex: Human Revolution
+Deus Ex: Mankind Divided
+Half-Life
+Half-Life: Opposing Force
+Half-Life: Blue Shift
+Half-Life 2
+Half-Life 2: Episode One
+Half-Life 2: Episode Two
+Half-Life: Alyx
+Portal
+Portal 2
+Counter-Strike
+Counter-Strike: Condition Zero
+Counter-Strike: Source
+Counter-Strike: Global Offensive
+Counter-Strike 2
+Team Fortress Classic
+Team Fortress 2
+Day of Defeat
+Day of Defeat: Source
+Left 4 Dead
+Left 4 Dead 2
+Dota 2
+Artifact
+Underlords
+Garry’s Mod
+The Orange Box
+Ricochet
+Deathmatch Classic
+Sven Co-op
+Black Mesa
+The Stanley Parable
+The Beginner’s Guide
+Firewatch
+Gone Home
+What Remains of Edith Finch
+Tacoma
+Everybody’s Gone to the Rapture
+Dear Esther
+The Vanishing of Ethan Carter
+The Witness
+The Talos Principle
+The Talos Principle 2
+Myst
+Riven
+Myst III: Exile
+Myst IV: Revelation
+Myst V: End of Ages
+Obduction
+Firmament
+The 7th Guest
+The 11th Hour
+Return of the Obra Dinn
+Her Story
+Telling Lies
+Immortality
+Papers Please
+Not Tonight
+Beholder
+Beholder 2
+Beholder 3
+Orwell
+Orwell: Ignorance Is Strength
+This War of Mine
+Frostpunk
+Frostpunk 2
+The Long Dark
+The Flame in the Flood
+The Forest
+Sons of the Forest
+Green Hell
+Subnautica
+Subnautica: Below Zero
+Stranded Deep
+Raft
+Grounded
+Valheim
+Enshrouded
+The Planet Crafter
+Astroneer
+No Man’s Sky
+Starfield
+Elite Dangerous
+Star Citizen
+EVE Online
+X: Beyond the Frontier
+X2: The Threat
+X3: Reunion
+X3: Terran Conflict
+X4: Foundations
+Freelancer
+Starlancer
+Wing Commander
+Wing Commander II
+Wing Commander III: Heart of the Tiger
+Wing Commander IV: The Price of Freedom
+Wing Commander: Prophecy
+Privateer
+Privateer 2: The Darkening
+Freespace
+Freespace 2
+Descent
+Descent II
+Descent 3
+Rebel Galaxy
+Rebel Galaxy Outlaw
+Everspace
+Everspace 2
+FTL: Faster Than Light
+Into the Breach
+Starsector
+BattleTech
+MechWarrior
+MechWarrior 2
+MechWarrior 3
+MechWarrior 4: Vengeance
+MechWarrior Online
+MechWarrior 5: Mercenaries
+Armored Core
+Armored Core 2
+Armored Core 3
+Armored Core 4
+Armored Core V
+Armored Core VI: Fires of Rubicon
+Front Mission
+Front Mission 2
+Front Mission 3
+Front Mission 4
+Front Mission 5
+Front Mission Evolved
+Zone of the Enders
+Zone of the Enders: The 2nd Runner
+Titanfall
+Titanfall 2
+Apex Legends
+Call of Duty
+Call of Duty 2
+Call of Duty 3
+Call of Duty 4: Modern Warfare
+Call of Duty: World at War
+Call of Duty: Modern Warfare 2
+Call of Duty: Black Ops
+Call of Duty: Modern Warfare 3
+Call of Duty: Black Ops II
+Call of Duty: Ghosts
+Call of Duty: Advanced Warfare
+Call of Duty: Black Ops III
+Call of Duty: Infinite Warfare
+Call of Duty: WWII
+Call of Duty: Black Ops 4
+Call of Duty: Modern Warfare (2019)
+Call of Duty: Black Ops Cold War
+Call of Duty: Vanguard
+Call of Duty: Modern Warfare II
+Call of Duty: Modern Warfare III
+Call of Duty: Black Ops 6
+Call of Duty: Warzone
+Call of Duty: Mobile
+Battlefield 1942
+Battlefield Vietnam
+Battlefield 2
+Battlefield 2142
+Battlefield: Bad Company
+Battlefield: Bad Company 2
+Battlefield 3
+Battlefield 4
+Battlefield Hardline
+Battlefield 1
+Battlefield V
+Battlefield 2042
+Medal of Honor
+Medal of Honor: Allied Assault
+Medal of Honor: Frontline
+Medal of Honor: Rising Sun
+Medal of Honor: European Assault
+Medal of Honor: Airborne
+Medal of Honor (2010)
+Medal of Honor: Warfighter
+Brothers in Arms: Road to Hill 30
+Brothers in Arms: Earned in Blood
+Brothers in Arms: Hell’s Highway
+Spec Ops: The Line
+Tom Clancy’s Rainbow Six
+Rainbow Six: Rogue Spear
+Rainbow Six 3: Raven Shield
+Rainbow Six: Vegas
+Rainbow Six: Vegas 2
+Rainbow Six Siege
+Rainbow Six Extraction
+Tom Clancy’s Ghost Recon
+Ghost Recon 2
+Ghost Recon Advanced Warfighter
+Ghost Recon Advanced Warfighter 2
+Ghost Recon Future Soldier
+Ghost Recon Wildlands
+Ghost Recon Breakpoint
+Tom Clancy’s Splinter Cell
+Splinter Cell: Pandora Tomorrow
+Splinter Cell: Chaos Theory
+Splinter Cell: Double Agent
+Splinter Cell: Conviction
+Splinter Cell: Blacklist
+Tom Clancy’s The Division
+The Division 2
+Tom Clancy’s H.A.W.X.
+H.A.W.X. 2
+Assassin’s Creed
+Assassin’s Creed II
+Assassin’s Creed: Brotherhood
+Assassin’s Creed: Revelations
+Assassin’s Creed III
+Assassin’s Creed IV: Black Flag
+Assassin’s Creed Rogue
+Assassin’s Creed Unity
+Assassin’s Creed Syndicate
+Assassin’s Creed Origins
+Assassin’s Creed Odyssey
+Assassin’s Creed Valhalla
+Assassin’s Creed Mirage
+Assassin’s Creed Shadows
+Assassin’s Creed Chronicles: China
+Assassin’s Creed Chronicles: India
+Assassin’s Creed Chronicles: Russia
+Far Cry
+Far Cry 2
+Far Cry 3
+Far Cry 3: Blood Dragon
+Far Cry 4
+Far Cry Primal
+Far Cry 5
+Far Cry New Dawn
+Far Cry 6
+Watch Dogs
+Watch Dogs 2
+Watch Dogs: Legion
+Prince of Persia
+Prince of Persia 2: The Shadow and the Flame
+Prince of Persia: The Sands of Time
+Prince of Persia: Warrior Within
+Prince of Persia: The Two Thrones
+Prince of Persia (2008)
+Prince of Persia: The Forgotten Sands
+The Lost Crown
+The Rogue Prince of Persia
+Rayman
+Rayman 2: The Great Escape
+Rayman 3: Hoodlum Havoc
+Rayman Origins
+Rayman Legends
+Beyond Good & Evil
+Beyond Good & Evil 2
+TrackMania
+TrackMania Nations
+TrackMania United
+TrackMania Turbo
+The Crew
+The Crew 2
+The Crew Motorfest
+Splinter Cell: Essentials
+Valiant Hearts: The Great War
+Child of Light
+Immortals Fenyx Rising
+Riders Republic
+Steep
+For Honor
+Brawlhalla
+Prince of Persia: Escape
+Just Dance
+Just Dance 2
+Just Dance 3
+Just Dance 4
+Just Dance 2014
+Just Dance 2015
+Just Dance 2016
+Just Dance 2017
+Just Dance 2018
+Just Dance 2019
+Just Dance 2020
+Just Dance 2021
+Just Dance 2022
+Just Dance 2023 Edition
+Just Dance 2024 Edition
+Just Dance 2025 Edition
+Rabbids Go Home
+Rayman Raving Rabbids
+Red Steel
+Red Steel 2
+ZombiU
+The Settlers
+The Settlers II
+The Settlers III
+The Settlers IV
+The Settlers: Heritage of Kings
+The Settlers: Rise of an Empire
+The Settlers 7: Paths to a Kingdom
+Anno 1602
+Anno 1503
+Anno 1701
+Anno 1404
+Anno 2070
+Anno 2205
+Anno 1800
+Silent Hunter
+Silent Hunter II
+Silent Hunter III
+Silent Hunter 4: Wolves of the Pacific
+Silent Hunter 5: Battle of the Atlantic
+Driver
+Driver 2
+Driv3r
+Driver: Parallel Lines
+Driver: San Francisco
+Test Drive
+Test Drive II: The Duel
+Test Drive Unlimited
+Test Drive Unlimited 2
+Test Drive Unlimited Solar Crown
+Need for Speed
+Need for Speed II
+Need for Speed III: Hot Pursuit
+Need for Speed: High Stakes
+Need for Speed: Porsche Unleashed
+Need for Speed: Hot Pursuit 2
+Need for Speed: Underground
+Need for Speed: Underground 2
+Need for Speed: Most Wanted (2005)
+Need for Speed: Carbon
+Need for Speed: ProStreet
+Need for Speed: Undercover
+Need for Speed: Shift
+Need for Speed: Hot Pursuit (2010)
+Need for Speed: The Run
+Need for Speed: Most Wanted (2012)
+Need for Speed Rivals
+Need for Speed (2015)
+Need for Speed Payback
+Need for Speed Heat
+Need for Speed Unbound
+Burnout
+Burnout 2: Point of Impact
+Burnout 3: Takedown
+Burnout Revenge
+Burnout Dominator
+Burnout Paradise
+Wipeout
+Wipeout 2097
+Wipeout 3
+Wipeout Fusion
+Wipeout Pure
+Wipeout Pulse
+Wipeout HD
+Wipeout Omega Collection
+Ridge Racer
+Ridge Racer Revolution
+Ridge Racer Type 4
+Ridge Racer V
+Ridge Racer 6
+Ridge Racer 7
+Sega Rally 2
+Crazy Taxi 2
+Crazy Taxi 3: High Roller
+OutRun 2006: Coast 2 Coast
+Initial D Arcade Stage
+Tokyo Xtreme Racer
+Tokyo Xtreme Racer 2
+Tokyo Xtreme Racer Zero
+Auto Modellista
+Gran Turismo
+Gran Turismo 2
+Gran Turismo 3: A-Spec
+Gran Turismo 4
+Gran Turismo 5
+Gran Turismo 6
+Gran Turismo Sport
+Gran Turismo 7
+Forza Motorsport
+Forza Motorsport 2
+Forza Motorsport 3
+Forza Motorsport 4
+Forza Motorsport 5
+Forza Motorsport 6
+Forza Motorsport 7
+Forza Motorsport (2023)
+Forza Horizon
+Forza Horizon 2
+Forza Horizon 3
+Forza Horizon 4
+Forza Horizon 5
+Project Gotham Racing
+Project Gotham Racing 2
+Project Gotham Racing 3
+Project Gotham Racing 4
+Colin McRae Rally
+Colin McRae Rally 2.0
+Colin McRae Rally 3
+Colin McRae Rally 04
+Colin McRae Rally 2005
+Dirt
+Dirt 2
+Dirt 3
+Dirt Showdown
+Dirt Rally
+Dirt Rally 2.0
+EA Sports WRC
+World Rally Championship
+WRC 2
+WRC 3
+WRC 4
+WRC 5
+WRC 6
+WRC 7
+WRC 8
+WRC 9
+WRC 10
+WRC Generations
+Richard Burns Rally
+V-Rally
+V-Rally 2
+V-Rally 3
+V-Rally 4
+F1 2000
+F1 2001
+F1 2002
+F1 Challenge ’99–’02
+F1 2003
+F1 2004
+F1 2005
+F1 2006
+F1 2010
+F1 2011
+F1 2012
+F1 2013
+F1 2014
+F1 2015
+F1 2016
+F1 2017
+F1 2018
+F1 2019
+F1 2020
+F1 2021
+F1 22
+F1 23
+F1 24
+MotoGP
+MotoGP 2
+MotoGP 3
+MotoGP 4
+MotoGP 06
+MotoGP 07
+MotoGP 08
+MotoGP 09/10
+MotoGP 10/11
+MotoGP 13
+MotoGP 14
+MotoGP 15
+MotoGP 17
+MotoGP 18
+MotoGP 19
+MotoGP 20
+MotoGP 21
+MotoGP 22
+MotoGP 23
+MotoGP 24
+Tourist Trophy
+Ride
+Ride 2
+Ride 3
+Ride 4
+Ride 5
+MX vs. ATV Unleashed
+MX vs. ATV Untamed
+MX vs. ATV Reflex
+MX vs. ATV Alive
+MX vs. ATV Supercross
+MX vs. ATV All Out
+Excitebike 64
+Wave Race: Blue Storm
+1080° Avalanche
+SSX
+SSX Tricky
+SSX 3
+SSX On Tour
+Shaun White Snowboarding
+Tony Hawk’s Pro Skater
+Tony Hawk’s Pro Skater 2
+Tony Hawk’s Pro Skater 3
+Tony Hawk’s Pro Skater 4
+Tony Hawk’s Underground
+Tony Hawk’s Underground 2
+Tony Hawk’s American Wasteland
+Tony Hawk’s Project 8
+Tony Hawk’s Proving Ground
+Tony Hawk’s Pro Skater 5
+Tony Hawk’s Pro Skater 1 + 2
+Skate
+Skate 2
+Skate 3
+Skate 4
+Dave Mirra Freestyle BMX
+Dave Mirra Freestyle BMX 2
+Mat Hoffman’s Pro BMX
+Mat Hoffman’s Pro BMX 2
+BMX XXX
+Kelly Slater’s Pro Surfer
+OlliOlli
+OlliOlli2: Welcome to Olliwood
+OlliOlli World
+Lonely Mountains: Downhill
+Descenders
+NBA Jam
+NBA Jam Tournament Edition
+NBA Street
+NBA Street Vol. 2
+NBA Street V3
+NBA 2K
+NBA 2K1
+NBA 2K2
+NBA 2K3
+NBA 2K4
+NBA 2K5
+NBA 2K6
+NBA 2K7
+NBA 2K8
+NBA 2K9
+NBA 2K10
+NBA 2K11
+NBA 2K12
+NBA 2K13
+NBA 2K14
+NBA 2K15
+NBA 2K16
+NBA 2K17
+NBA 2K18
+NBA 2K19
+NBA 2K20
+NBA 2K21
+NBA 2K22
+NBA 2K23
+NBA 2K24
+NBA 2K25
+NBA Live
+NBA Live 95
+NBA Live 96
+NBA Live 97
+NBA Live 98
+NBA Live 99
+NBA Live 2000
+NBA Live 2001
+NBA Live 2002
+NBA Live 2003
+NBA Live 2004
+NBA Live 2005
+NBA Live 06
+NBA Live 07
+NBA Live 08
+NBA Live 09
+NBA Live 10
+Madden NFL
+John Madden Football
+Madden NFL 94
+Madden NFL 95
+Madden NFL 96
+Madden NFL 97
+Madden NFL 98
+Madden NFL 99
+Madden NFL 2000
+Madden NFL 2001
+Madden NFL 2002
+Madden NFL 2003
+Madden NFL 2004
+Madden NFL 2005
+Madden NFL 06
+Madden NFL 07
+Madden NFL 08
+Madden NFL 09
+Madden NFL 10
+Madden NFL 11
+Madden NFL 12
+Madden NFL 13
+Madden NFL 25
+Madden NFL 15
+Madden NFL 16
+Madden NFL 17
+Madden NFL 18
+Madden NFL 19
+Madden NFL 20
+Madden NFL 21
+Madden NFL 22
+Madden NFL 23
+Madden NFL 24
+Madden NFL 26
+NFL 2K
+NFL 2K1
+NFL 2K2
+NFL 2K3
+ESPN NFL 2K5
+NFL Blitz
+NFL Blitz 2000
+NFL Blitz 2001
+NFL Street
+NFL Street 2
+NFL Street 3
+College Football 25
+College Football 26
+FIFA International Soccer
+FIFA 94
+FIFA 95
+FIFA 96
+FIFA 97
+FIFA 98
+FIFA 99
+FIFA 2000
+FIFA 2001
+FIFA 2002
+FIFA 2003
+FIFA 2004
+FIFA 2005
+FIFA 06
+FIFA 07
+FIFA 08
+FIFA 09
+FIFA 10
+FIFA 11
+FIFA 12
+FIFA 13
+FIFA 14
+FIFA 15
+FIFA 16
+FIFA 17
+FIFA 18
+FIFA 19
+FIFA 20
+FIFA 21
+FIFA 22
+FIFA 23
+EA Sports FC 24
+EA Sports FC 25
+EA Sports FC 26
+Pro Evolution Soccer
+Pro Evolution Soccer 2
+Pro Evolution Soccer 3
+Pro Evolution Soccer 4
+Pro Evolution Soccer 5
+Pro Evolution Soccer 6
+Pro Evolution Soccer 2008
+Pro Evolution Soccer 2009
+Pro Evolution Soccer 2010
+Pro Evolution Soccer 2011
+Pro Evolution Soccer 2012
+Pro Evolution Soccer 2013
+Pro Evolution Soccer 2014
+Pro Evolution Soccer 2015
+Pro Evolution Soccer 2016
+Pro Evolution Soccer 2017
+Pro Evolution Soccer 2018
+Pro Evolution Soccer 2019
+eFootball PES 2020
+eFootball PES 2021
+eFootball
+Football Manager 2005
+Football Manager 2006
+Football Manager 2007
+Football Manager 2008
+Football Manager 2009
+Football Manager 2010
+Football Manager 2011
+Football Manager 2012
+Football Manager 2013
+Football Manager 2014
+Football Manager 2015
+Football Manager 2016
+Football Manager 2017
+Football Manager 2018
+Football Manager 2019
+Football Manager 2020
+Football Manager 2021
+Football Manager 2022
+Football Manager 2023
+Football Manager 2024
+Football Manager 2025
+Championship Manager
+Championship Manager 2
+Championship Manager 3
+Championship Manager 4
+LMA Manager
+Sensible Soccer
+Sensible World of Soccer
+Kick Off
+Kick Off 2
+Actua Soccer
+Virtua Striker
+This Is Football
+Captain Tsubasa
+Captain Tsubasa: Rise of New Champions
+Mario Strikers
+Mario Strikers Charged
+Mario Strikers: Battle League
+Rocket League
+NHL 94
+NHL 95
+NHL 96
+NHL 97
+NHL 98
+NHL 99
+NHL 2000
+NHL 2001
+NHL 2002
+NHL 2003
+NHL 2004
+NHL 05
+NHL 06
+NHL 07
+NHL 08
+NHL 09
+NHL 10
+NHL 11
+NHL 12
+NHL 13
+NHL 14
+NHL 15
+NHL 16
+NHL 17
+NHL 18
+NHL 19
+NHL 20
+NHL 21
+NHL 22
+NHL 23
+NHL 24
+NHL 25
+NHL 2K
+NHL 2K2
+NHL 2K3
+NHL 2K5
+NHL 2K6
+NHL 2K7
+NHL 2K8
+NHL 2K9
+NHL Hitz
+NHL Hitz 2002
+NHL Hitz 20-03
+NHL Hitz Pro
+MLB The Show
+MLB The Show 06
+MLB The Show 07
+MLB The Show 08
+MLB The Show 09
+MLB The Show 10
+MLB The Show 11
+MLB The Show 12
+MLB The Show 13
+MLB The Show 14
+MLB The Show 15
+MLB The Show 16
+MLB The Show 17
+MLB The Show 18
+MLB The Show 19
+MLB The Show 20
+MLB The Show 21
+MLB The Show 22
+MLB The Show 23
+MLB The Show 24
+MLB The Show 25
+MVP Baseball 2003
+MVP Baseball 2004
+MVP Baseball 2005
+Ken Griffey Jr. Presents Major League Baseball
+Wii Sports
+Wii Sports Resort
+Nintendo Switch Sports
+Wii Fit
+Wii Fit Plus
+Ring Fit Adventure
+Fitness Boxing
+Fitness Boxing 2
+Zumba Fitness
+Dance Dance Revolution
+Dance Dance Revolution 2ndMIX
+Dance Dance Revolution Extreme
+Dance Dance Revolution SuperNOVA
+Dance Dance Revolution X
+Pump It Up
+In the Groove
+Guitar Hero
+Guitar Hero II
+Guitar Hero III: Legends of Rock
+Guitar Hero World Tour
+Guitar Hero 5
+Guitar Hero: Warriors of Rock
+Guitar Hero: Aerosmith
+Guitar Hero: Metallica
+Guitar Hero: Van Halen
+Guitar Hero: Smash Hits
+Guitar Hero: On Tour
+Guitar Hero: World Tour Mobile
+Rock Band
+Rock Band 2
+Rock Band 3
+Rock Band 4
+Rock Band Beatles
+The Beatles: Rock Band
+Green Day: Rock Band
+DJ Hero
+DJ Hero 2
+Rocksmith
+Rocksmith 2014
+Rocksmith+
+PaRappa the Rapper
+Um Jammer Lammy
+Gitaroo Man
+Amplitude
+Frequency
+Beat Saber
+Thumper
+Audiosurf
+Audiosurf 2
+Crypt of the NecroDancer
+Cadence of Hyrule
+Rhythm Heaven
+Rhythm Heaven Fever
+Rhythm Heaven Megamix
+Elite Beat Agents
+Osu! Tatakae! Ouendan
+Ouendan 2
+Taiko no Tatsujin
+Taiko no Tatsujin: Drum ‘n’ Fun!
+Taiko no Tatsujin: Rhythm Festival
+Project Sekai: Colorful Stage!
+Arcaea
+Cytus
+Cytus II
+Deemo
+Muse Dash
+Friday Night Funkin’
+A Dance of Fire and Ice
+Geometry Dash
+Beatmania
+Beatmania IIDX
+Pop’n Music
+GuitarFreaks
+Drummania
+Jubeat
+Sound Voltex
+Dance Evolution
+Donkey Konga
+Donkey Konga 2
+Donkey Konga 3
+Mario Mix
+Mario Paint
+Bomberman
+Bomberman ’94
+Super Bomberman
+Super Bomberman 2
+Super Bomberman 3
+Super Bomberman 4
+Super Bomberman 5
+Bomberman 64
+Bomberman Hero
+Bomberman Generation
+Bomberman Jetters
+Bomberman Live
+Super Bomberman R
+Super Bomberman R 2
+Puyo Puyo 2
+Puyo Puyo Sun
+Puyo Puyo Fever
+Kirby’s Avalanche
+Tetris
+Tetris Plus
+Tetris Attack
+Tetris DS
+Tetris Effect
+Tetris Effect: Connected
+Tetris 99
+Lumines II
+Lumines: Electronic Symphony
+Meteos
+Puzzle League
+Panel de Pon
+Puzzle Bobble
+Bust-A-Move
+Bust-A-Move 2
+Bust-A-Move 3
+Magical Drop
+Magical Drop III
+Columns III
+Dr. Mario
+Dr. Mario 64
+Yoshi
+Yoshi’s Cookie
+Wario’s Woods
+Lemmings
+Lemmings 2: The Tribes
+Lemmings Revolution
+The Incredible Machine
+The Incredible Machine 2
+World of Goo
+Little Inferno
+Human Resource Machine
+7 Billion Humans
+Baba Is You
+Patrick’s Parabox
+Stephen’s Sausage Roll
+A Monster’s Expedition
+Braid
+Fez
+Tunic
+Cocoon
+Manifold Garden
+Antichamber
+Superliminal
+The Entropy Centre
+Q.U.B.E.
+Q.U.B.E. 2
+The Turing Test
+The Swapper
+Inside
+Limbo
+Somerville
+Planet of Lana
+Another World
+Flashback
+Heart of Darkness
+Oddworld: Abe’s Oddysee
+Oddworld: Abe’s Exoddus
+Oddworld: Munch’s Oddysee
+Oddworld: Stranger’s Wrath
+Oddworld: New ’n’ Tasty
+Oddworld: Soulstorm
+Abe’s Exoddus
+Flashback: The Quest for Identity
+Out of This World
+The Last Express
+Beneath a Steel Sky
+Lure of the Temptress
+Broken Sword: The Shadow of the Templars
+Broken Sword II: The Smoking Mirror
+Broken Sword: The Sleeping Dragon
+Broken Sword: The Angel of Death
+Broken Sword 5: The Serpent’s Curse
+The Secret of Monkey Island
+Monkey Island 2: LeChuck’s Revenge
+The Curse of Monkey Island
+Escape from Monkey Island
+Tales of Monkey Island
+Return to Monkey Island
+Maniac Mansion
+Day of the Tentacle
+Sam & Max Hit the Road
+Full Throttle
+Grim Fandango
+The Dig
+Indiana Jones and the Fate of Atlantis
+Indiana Jones and the Last Crusade
+Loom
+King’s Quest
+King’s Quest II
+King’s Quest III
+King’s Quest IV
+King’s Quest V
+King’s Quest VI
+King’s Quest VII
+Space Quest
+Space Quest II
+Space Quest III
+Space Quest IV
+Space Quest V
+Space Quest 6
+Police Quest
+Police Quest II
+Police Quest III
+Police Quest IV
+Quest for Glory
+Quest for Glory II
+Quest for Glory III
+Quest for Glory IV
+Leisure Suit Larry
+Leisure Suit Larry 2
+Leisure Suit Larry 3
+Leisure Suit Larry 5
+Leisure Suit Larry 6
+Leisure Suit Larry 7
+Phantasmagoria
+Gabriel Knight: Sins of the Fathers
+Gabriel Knight 2: The Beast Within
+Gabriel Knight 3: Blood of the Sacred
+Blood of the Damned
+The Longest Journey
+Dreamfall: The Longest Journey
+Dreamfall Chapters
+Syberia
+Syberia II
+Syberia 3
+Syberia: The World Before
+Machinarium
+Botanicula
+Samorost
+Samorost 2
+Samorost 3
+Chuchel
+The Tiny Bang Story
+Deponia
+Chaos on Deponia
+Goodbye Deponia
+Deponia Doomsday
+The Dark Eye: Chains of Satinav
+Memoria
+Whispered World
+Edna & Harvey: The Breakout
+Edna & Harvey: Harvey’s New Eyes
+Thimbleweed Park
+Kathy Rain
+Kathy Rain 2: Soothsayer
+Unavowed
+Technobabylon
+Primordia
+Gemini Rue
+Blackwell Legacy
+Blackwell Unbound
+Blackwell Convergence
+Blackwell Deception
+Blackwell Epiphany
+The Shivah
+Resonance
+Shardlight
+The Excavation of Hob’s Barrow
+The Case of the Golden Idol
+The Rise of the Golden Idol
+The Roottrees Are Dead
+The Wolf Among Us
+The Walking Dead
+The Walking Dead: Season Two
+The Walking Dead: A New Frontier
+The Walking Dead: The Final Season
+Tales from the Borderlands
+The Expanse: A Telltale Series
+Batman: The Telltale Series
+Batman: The Enemy Within
+The Dark Pictures Anthology: Man of Medan
+Little Hope
+House of Ashes
+The Devil in Me
+Until Dawn
+The Quarry
+Heavy Rain
+Beyond: Two Souls
+Detroit: Become Human
+Fahrenheit
+Indigo Prophecy
+Life Is Strange
+Life Is Strange: Before the Storm
+Life Is Strange 2
+Life Is Strange: True Colors
+Life Is Strange: Double Exposure
+Tell Me Why
+As Dusk Falls
+Oxenfree
+Oxenfree II: Lost Signals
+Night in the Woods
+Kentucky Route Zero
+Season: A Letter to the Future
+Road 96
+Road 96: Mile 0
+The Stanley Parable: Ultra Deluxe
+The Painscreek Killings
+The Path
+The Cat Lady
+Fran Bow
+Little Misfortune
+Sally Face
+Detention
+Devotion
+Home
+Lone Survivor
+World of Horror
+Darkwood
+Signalis
+Crow Country
+Tormented Souls
+Resident Evil
+Resident Evil 2
+Resident Evil 3: Nemesis
+Resident Evil Code: Veronica
+Resident Evil 0
+Resident Evil 4
+Resident Evil 5
+Resident Evil 6
+Resident Evil 7: Biohazard
+Resident Evil Village
+Resident Evil Revelations
+Resident Evil Revelations 2
+Resident Evil 2 (2019)
+Resident Evil 3 (2020)
+Resident Evil 4 (2023)
+Resident Evil: Outbreak
+Resident Evil: Outbreak File 2
+Resident Evil: Survivor
+Resident Evil: Dead Aim
+Resident Evil: The Umbrella Chronicles
+Resident Evil: The Darkside Chronicles
+Dino Crisis
+Dino Crisis 2
+Dino Crisis 3
+Onimusha: Warlords
+Onimusha 2: Samurai’s Destiny
+Onimusha 3: Demon Siege
+Onimusha: Dawn of Dreams
+Devil May Cry
+Devil May Cry 2
+Devil May Cry 3: Dante’s Awakening
+Devil May Cry 4
+DmC: Devil May Cry
+Devil May Cry 5
+Bayonetta
+Bayonetta 2
+Bayonetta 3
+Astral Chain
+Viewtiful Joe
+Viewtiful Joe 2
+God Hand
+Okami
+Okamiden
+The Evil Within
+The Evil Within 2
+Haunting Ground
+Clock Tower
+Clock Tower 2
+Clock Tower 3
+Rule of Rose
+Kuon
+Siren
+Siren 2
+Siren: Blood Curse
+Fatal Frame
+Fatal Frame II: Crimson Butterfly
+Fatal Frame III: The Tormented
+Fatal Frame: Mask of the Lunar Eclipse
+Fatal Frame: Maiden of Black Water
+Silent Hill
+Silent Hill 2
+Silent Hill 3
+Silent Hill 4: The Room
+Silent Hill: Origins
+Silent Hill: Homecoming
+Silent Hill: Shattered Memories
+Silent Hill: Downpour
+Silent Hill 2 (2024)
+Silent Hill f
+P.T.
+Alone in the Dark
+Alone in the Dark 2
+Alone in the Dark: The New Nightmare
+Alone in the Dark (2008)
+Alone in the Dark (2024)
+Amnesia: The Dark Descent
+Amnesia: A Machine for Pigs
+Amnesia: Rebirth
+Amnesia: The Bunker
+Penumbra: Overture
+Penumbra: Black Plague
+SOMA
+Outlast
+Outlast 2
+The Outlast Trials
+Alien: Isolation
+Alien: Dark Descent
+Aliens: Fireteam Elite
+The Thing
+Dead Space
+Dead Space 2
+Dead Space 3
+Dead Space (2023)
+Callisto Protocol
+Condemned: Criminal Origins
+Condemned 2: Bloodshot
+F.E.A.R.
+F.E.A.R. 2: Project Origin
+F.E.A.R. 3
+Manhunt
+Manhunt 2
+The Suffering
+The Suffering: Ties That Bind
+Dark Pictures: Man of Medan
+Little Nightmares
+Little Nightmares II
+Little Nightmares III
+Bramble: The Mountain King
+Bendy and the Ink Machine
+Bendy and the Dark Revival
+Five Nights at Freddy’s
+Five Nights at Freddy’s 2
+Five Nights at Freddy’s 3
+Five Nights at Freddy’s 4
+Five Nights at Freddy’s: Sister Location
+Freddy Fazbear’s Pizzeria Simulator
+Ultimate Custom Night
+Five Nights at Freddy’s: Help Wanted
+Five Nights at Freddy’s: Security Breach
+Five Nights at Freddy’s: Into the Pit
+Poppy Playtime
+Poppy Playtime: Chapter 2
+Poppy Playtime: Chapter 3
+Poppy Playtime: Chapter 4
+Baldi’s Basics in Education and Learning
+Hello Neighbor
+Hello Neighbor 2
+Granny
+Slender: The Eight Pages
+Slender: The Arrival
+Phasmophobia
+Lethal Company
+Content Warning
+Pacify
+Devour
+Dead by Daylight
+Friday the 13th: The Game
+The Texas Chain Saw Massacre
+DreadOut
+DreadOut 2
+The Mortuary Assistant
+Visage
+Madison
+The Walking Dead: Saints & Sinners
+The Last of Us
+The Last of Us Part II
+The Last of Us Part I
+Uncharted: Drake’s Fortune
+Uncharted 2: Among Thieves
+Uncharted 3: Drake’s Deception
+Uncharted 4: A Thief’s End
+Uncharted: The Lost Legacy
+Jak and Daxter: The Precursor Legacy
+Jak II
+Jak 3
+Jak X: Combat Racing
+Ratchet & Clank
+Going Commando
+Up Your Arsenal
+Deadlocked
+Tools of Destruction
+A Crack in Time
+Into the Nexus
+Ratchet & Clank (2016)
+Rift Apart
+Sly Cooper and the Thievius Raccoonus
+Sly 2: Band of Thieves
+Sly 3: Honor Among Thieves
+Sly Cooper: Thieves in Time
+Infamous
+Infamous 2
+Infamous: Second Son
+Infamous: First Light
+Ghost of Tsushima
+Ghost of Yōtei
+God of War
+God of War II
+God of War III
+God of War: Ascension
+God of War (2018)
+God of War Ragnarök
+God of War: Chains of Olympus
+God of War: Ghost of Sparta
+Horizon Zero Dawn
+Horizon Forbidden West
+Horizon Call of the Mountain
+Days Gone
+Returnal
+Astro Bot
+Astro’s Playroom
+The Order: 1886
+Killzone
+Killzone 2
+Killzone 3
+Killzone: Shadow Fall
+Resistance: Fall of Man
+Resistance 2
+Resistance 3
+Twisted Metal
+Twisted Metal 2
+Twisted Metal: Black
+Twisted Metal (2012)
+Shadow of the Colossus
+Ico
+The Last Guardian
+Demon’s Souls
+Dark Souls
+Dark Souls II
+Dark Souls III
+Bloodborne
+Sekiro: Shadows Die Twice
+Elden Ring
+Elden Ring: Shadow of the Erdtree
+King’s Field
+King’s Field II
+King’s Field III
+King’s Field IV
+Nioh
+Nioh 2
+Wo Long: Fallen Dynasty
+Rise of the Ronin
+Ninja Gaiden
+Ninja Gaiden Black
+Ninja Gaiden II
+Ninja Gaiden 3
+Ninja Gaiden: Ragebound
+Dead or Alive
+Dead or Alive 2
+Dead or Alive 3
+Dead or Alive 4
+Dead or Alive 5
+Dead or Alive 6
+Dynasty Warriors
+Dynasty Warriors 2
+Dynasty Warriors 3
+Dynasty Warriors 4
+Dynasty Warriors 5
+Dynasty Warriors 6
+Dynasty Warriors 7
+Dynasty Warriors 8
+Dynasty Warriors 9
+Dynasty Warriors: Origins
+Samurai Warriors
+Samurai Warriors 2
+Samurai Warriors 3
+Samurai Warriors 4
+Samurai Warriors 5
+Warriors Orochi
+Warriors Orochi 2
+Warriors Orochi 3
+Warriors Orochi 4
+Fire Emblem Warriors
+One Piece: Pirate Warriors
+One Piece: Pirate Warriors 2
+One Piece: Pirate Warriors 3
+One Piece: Pirate Warriors 4
+Fist of the North Star: Ken’s Rage
+Sengoku Basara
+Sengoku Basara 2
+Sengoku Basara 3
+Sengoku Basara 4
+God Eater
+God Eater 2
+God Eater 3
+Monster Hunter
+Monster Hunter 2
+Monster Hunter Tri
+Monster Hunter 4
+Monster Hunter Generations
+Monster Hunter: World
+Monster Hunter Rise
+Monster Hunter Wilds
+Dauntless
+Toukiden
+Toukiden 2
+Soul Sacrifice
+Freedom Wars
+Final Fantasy Explorers
+Wild Hearts
+Dragon’s Dogma
+Dragon’s Dogma: Dark Arisen
+Dragon’s Dogma 2
+Shadow of Mordor
+Middle-earth: Shadow of War
+The Lord of the Rings: Gollum
+The Lord of the Rings: Return to Moria
+The Lord of the Rings: The Two Towers
+The Lord of the Rings: The Third Age
+The Lord of the Rings: War in the North
+The Hobbit
+The Hobbit (2003)
+The Lord of the Rings Online
+Harry Potter and the Philosopher’s Stone
+Harry Potter and the Chamber of Secrets
+Harry Potter and the Prisoner of Azkaban
+Harry Potter and the Goblet of Fire
+Harry Potter and the Order of the Phoenix
+Harry Potter and the Half-Blood Prince
+Harry Potter and the Deathly Hallows – Part 1
+Harry Potter and the Deathly Hallows – Part 2
+Hogwarts Legacy
+Quidditch Champions
+LEGO Harry Potter: Years 1–4
+LEGO Harry Potter: Years 5–7
+LEGO Star Wars: The Video Game
+LEGO Star Wars II: The Original Trilogy
+LEGO Star Wars: The Complete Saga
+LEGO Star Wars III: The Clone Wars
+LEGO Star Wars: The Force Awakens
+LEGO Star Wars: The Skywalker Saga
+LEGO Indiana Jones: The Original Adventures
+LEGO Indiana Jones 2: The Adventure Continues
+LEGO Batman: The Videogame
+LEGO Batman 2: DC Super Heroes
+LEGO Batman 3: Beyond Gotham
+LEGO Marvel Super Heroes
+LEGO Marvel Super Heroes 2
+LEGO Marvel’s Avengers
+LEGO City Undercover
+LEGO Jurassic World
+LEGO The Incredibles
+LEGO Dimensions
+LEGO Brawls
+LEGO Builder’s Journey
+LEGO Fortnite
+Minecraft
+Minecraft Dungeons
+Minecraft Legends
+Minecraft: Story Mode
+Minecraft Earth
+Terraria
+Starbound
+Core Keeper
+Necesse
+Vintage Story
+LEGO Worlds
+Roblox
+Fortnite
+Fortnite Save the World
+Fortnite Battle Royale
+Fortnite Festival
+Fall Guys
+Among Us
+Goose Goose Duck
+Town of Salem
+Town of Salem 2
+Project Winter
+Deceit
+Deceit 2
+Unfortunate Spacemen
+Barotrauma
+Space Station 13
+Space Station 14
+Trouble in Terrorist Town
+Prop Hunt
+SCP: Secret Laboratory
+SCP: Containment Breach
+SCP: 5K
+Deep Rock Galactic
+Helldivers
+Helldivers 2
+Vermintide
+Vermintide 2
+Darktide
+Payday: The Heist
+Payday 2
+Payday 3
+Killing Floor
+Killing Floor 2
+Killing Floor 3
+World War Z
+Back 4 Blood
+GTFO
+Risk of Rain
+Risk of Rain 2
+Risk of Rain Returns
+RoR2: Seekers of the Storm
+Warframe
+Borderlands
+Borderlands 2
+Borderlands: The Pre-Sequel
+Borderlands 3
+Tiny Tina’s Wonderlands
+Borderlands 4
+Path of Exile
+Path of Exile 2
+Torchlight
+Torchlight II
+Torchlight III
+Grim Dawn
+Last Epoch
+Titan Quest
+Titan Quest II
+The Incredible Adventures of Van Helsing
+Victor Vran
+Wolcen: Lords of Mayhem
+Hades
+Hades II
+Bastion
+Transistor
+Pyre
+Supergiant Games’ The Last Blade
+Dead Cells
+Hollow Knight
+Hollow Knight: Silksong
+Blasphemous
+Blasphemous 2
+Salt and Sanctuary
+Salt and Sacrifice
+Ender Lilies: Quietus of the Knights
+Ender Magnolia: Bloom in the Mist
+Ori and the Blind Forest
+Ori and the Will of the Wisps
+Guacamelee!
+Guacamelee! 2
+Axiom Verge
+Axiom Verge 2
+The Messenger
+Sea of Stars
+Chained Echoes
+CrossCode
+Hyper Light Drifter
+Hyper Light Breaker
+Katana ZERO
+Hotline Miami
+Hotline Miami 2: Wrong Number
+The Binding of Isaac
+The Binding of Isaac: Rebirth
+The Binding of Isaac: Repentance
+Enter the Gungeon
+Exit the Gungeon
+Nuclear Throne
+Wizard of Legend
+Wizard of Legend 2
+Spelunky
+Spelunky 2
+Rogue Legacy
+Rogue Legacy 2
+Slay the Spire
+Monster Train
+Inscryption
+Balatro
+Peglin
+Backpack Hero
+Vampire Survivors
+Brotato
+Halls of Torment
+20 Minutes Till Dawn
+Ravenswatch
+Children of Morta
+Moonlighter
+Cult of the Lamb
+Have a Nice Death
+Curse of the Dead Gods
+Dead Estate
+Revita
+Tiny Rogues
+Dungreed
+Skul: The Hero Slayer
+Warm Snow
+Astral Ascent
+Ember Knights
+Crown Trick
+Roguebook
+Across the Obelisk
+Griftlands
+Dicey Dungeons
+Loop Hero
+Darkest Dungeon
+Darkest Dungeon II
+Fear & Hunger
+Fear & Hunger 2: Termina
+The Banner Saga
+The Banner Saga 2
+The Banner Saga 3
+Battle Brothers
+Wartales
+XCOM: Enemy Unknown
+XCOM 2
+XCOM: Chimera Squad
+UFO: Enemy Unknown
+Xenonauts
+Xenonauts 2
+Jagged Alliance
+Jagged Alliance 2
+Jagged Alliance 3
+Silent Storm
+Phoenix Point
+Mario + Rabbids Kingdom Battle
+Mario + Rabbids Sparks of Hope
+Wargroove
+Wargroove 2
+Advance Wars 1+2: Re-Boot Camp
+Shining Force
+Shining Force II
+Shining Force III
+Langrisser
+Langrisser II
+Disgaea
+Disgaea 2
+Disgaea 3
+Disgaea 4
+Disgaea 5
+Disgaea 6
+Disgaea 7
+La Pucelle: Tactics
+Phantom Brave
+Makai Kingdom
+Soul Nomad & the World Eaters
+Record of Agarest War
+Valkyria Chronicles
+Valkyria Chronicles 2
+Valkyria Chronicles 3
+Valkyria Chronicles 4
+Sakura Wars
+Sakura Wars 2
+Sakura Wars 3
+Sakura Wars 4
+Sakura Wars (2019)
+Front Mission 1st: Remake
+MechCommander
+MechCommander 2
+Battletech: The Crescent Hawk’s Inception
+Battletech: The Crescent Hawk’s Revenge
+Jagged Alliance: Back in Action
+Phantom Doctrine
+Hard West
+Hard West 2
+The Lamplighters League
+Aliens: Dark Descent
+Othercide
+The Last Spell
+The Iron Oath
+The Dungeon of Naheulbeuk: The Amulet of Chaos
+King Arthur: Knight’s Tale
+Expeditions: Rome
+Expeditions: Viking
+Expeditions: Conquistador
+Banner Saga
+Gloomhaven
+Frosthaven
+For the King
+For the King II
+Solasta: Crown of the Magister
+Pathfinder: Kingmaker
+Pathfinder: Wrath of the Righteous
+Pillars of Eternity
+Pillars of Eternity II: Deadfire
+Tyranny
+Wasteland 2
+Wasteland 3
+Encased
+Colony Ship
+The Age of Decadence
+Shadowrun Returns
+Shadowrun: Dragonfall
+Shadowrun: Hong Kong
+Harebrained Schemes’ Battletech
+Underrail
+Atom RPG
+Arcanum: Of Steamworks and Magick Obscura
+Vampire: The Masquerade – Bloodlines
+Vampire: The Masquerade – Redemption
+Vampire: The Masquerade – Swansong
+Werewolf: The Apocalypse – Earthblood
+Bloodlines 2
+The Council
+The Outer Worlds
+The Outer Worlds 2
+Avowed
+Pentiment
+South Park: The Stick of Truth
+South Park: The Fractured but Whole
+The Simpsons: Hit & Run
+The Simpsons Game
+Futurama
+Family Guy Video Game!
+SpongeBob SquarePants: Battle for Bikini Bottom
+SpongeBob SquarePants: The Cosmic Shake
+Nickelodeon All-Star Brawl
+Nickelodeon All-Star Brawl 2
+Cartoon Network: Punch Time Explosion
+Cartoon Network Racing
+Looney Tunes: Sheep Raider
+Bugs Bunny: Lost in Time
+Tiny Toon Adventures: Buster’s Hidden Treasure
+Animaniacs
+DuckTales
+DuckTales 2
+Chip ’n Dale Rescue Rangers
+Chip ’n Dale Rescue Rangers 2
+Darkwing Duck
+TaleSpin
+The Jungle Book
+Aladdin
+The Lion King
+Toy Story
+Toy Story 2: Buzz Lightyear to the Rescue
+Toy Story 3
+Toy Story Mania!
+A Bug’s Life
+Finding Nemo
+Cars
+Cars 2
+Cars 3: Driven to Win
+Monsters Inc. Scream Team
+Monsters Inc. Scare Island
+The Incredibles
+The Incredibles: Rise of the Underminer
+WALL-E
+Up
+Ratatouille
+Brave
+Disney Infinity
+Disney Dreamlight Valley
+Epic Mickey
+Epic Mickey 2: The Power of Two
+Disney Illusion Island
+Mickey Mania
+Castle of Illusion Starring Mickey Mouse
+World of Illusion Starring Mickey Mouse and Donald Duck
+QuackShot
+Donald Duck: Goin’ Quackers
+Goof Troop
+The Great Circus Mystery Starring Mickey & Minnie
+Mickey’s Wild Adventure
+The Magical Quest Starring Mickey Mouse
+The Great Circus Mystery
+Mickey Mousecapade
+Who Framed Roger Rabbit
+The Emperor’s New Groove
+Chicken Little
+Bolt
+Disney’s Hercules
+Disney’s Tarzan
+Disney’s Extreme Skate Adventure
+Disney’s Chicken Little
+Disney’s Kim Possible
+Disney’s Meet the Robinsons
+Disney’s Alice in Wonderland
+Disney’s The Little Mermaid
+The Little Mermaid: Ariel’s Undersea Adventure
+The Nightmare Before Christmas: Oogie’s Revenge
+Tron 2.0
+Tron: Evolution
+Tron: Identity
+Star Wars: Jedi Arena
+Star Wars: The Empire Strikes Back
+Star Wars (1983)
+Star Wars: The Arcade Game
+Star Wars: The Video Game
+Star Wars: Rebel Assault
+Star Wars: Rebel Assault II
+Star Wars: Rogue Squadron II
+Star Wars: Rogue Squadron III
+Star Wars: Episode I – The Phantom Menace
+Star Wars: Jedi Power Battles
+Star Wars: Obi-Wan
+Star Wars: Jedi Starfighter
+Star Wars: Kinect
+Star Wars: Hunters
+Star Wars: Outlaws
+Indiana Jones and the Infernal Machine
+Indiana Jones and the Emperor’s Tomb
+Indiana Jones and the Staff of Kings
+Indiana Jones and the Great Circle
+007: GoldenEye
+Tomorrow Never Dies
+The World Is Not Enough
+Agent Under Fire
+Nightfire
+Everything or Nothing
+From Russia with Love
+Quantum of Solace
+Blood Stone
+007 Legends
+GoldenEye 007 (2010)
+GoldenEye 007: Reloaded
+Mission: Impossible
+Mission: Impossible (1998)
+Mission: Impossible: Operation Surma
+The Bourne Conspiracy
+The Godfather
+The Godfather II
+Scarface: The World Is Yours
+The Warriors
+Enter the Matrix
+The Matrix: Path of Neo
+The Matrix Online
+Ghostbusters: The Video Game
+Ghostbusters: Spirits Unleashed
+Back to the Future: The Game
+Jurassic Park: The Game
+Jurassic Park: Operation Genesis
+Jurassic World Evolution
+Jurassic World Evolution 2
+Jaws Unleashed
+King Kong
+Peter Jackson’s King Kong
+Avatar: The Game
+Avatar: Frontiers of Pandora
+Mad Max
+The Matrix Awakens
+RoboCop: Rogue City
+Terminator: Resistance
+Terminator 2D: No Fate
+RoboCop vs. The Terminator
+Aliens: Colonial Marines
+Predator: Hunting Grounds
+Predator: Concrete Jungle
+Rambo: The Video Game
+Friday the 13th
+Halloween
+Evil Dead: The Game
+Army of Darkness: Defense
+The Walking Dead: Survival Instinct
+The Walking Dead: Destinies
+The Walking Dead: Onslaught
+The Walking Dead: The Telltale Series
+The Walking Dead: Michonne
+The Walking Dead: No Man’s Land
+The Walking Dead: Road to Survival
+The Walking Dead: All-Stars
+The Wolf Among Us 2
+New Tales from the Borderlands
+Tales from the Borderlands: A Telltale Games Series
+Street Fighter II
+Mortal Kombat
+Pac-Man
+Space Invaders
+Galaga
+Galaxian
+Asteroids
+Centipede
+Missile Command
+Defender
+Joust
+Robotron: 2084
+Dig Dug
+Qbert
+Frogger
+Mario Bros.
+Popeye
+BurgerTime
+Dig Dug II
+Xevious
+Mappy
+Rally-X
+Bosconian
+Bomb Jack
+Bubble Bobble
+Rainbow Islands
+New Zealand Story
+Wonder Boy
+Wonder Boy in Monster Land
+Wonder Boy III: The Dragon’s Trap
+Wonder Boy in Monster World
+Monster World IV
+Kid Niki: Radical Ninja
+Rygar
+Contra
+Super Contra
+Contra III: The Alien Wars
+Contra: Hard Corps
+Super C
+Gradius
+Gradius II
+Gradius III
+Gradius IV
+Salamander
+Life Force
+R-Type
+R-Type II
+R-Type Leo
+Darius
+Darius II
+Darius Gaiden
+G-Darius
+RayForce
+RayStorm
+RayCrisis
+DoDonPachi
+DoDonPachi DaiOuJou
+Mushihimesama
+Ikaruga
+Radiant Silvergun
+Battle Garegga
+Batsugun
+Raiden
+Raiden II
+Raiden DX
+Raiden III
+Raiden IV
+Raiden V
+Aero Fighters
+Aero Fighters 2
+Aero Fighters 3
+1942
+1943: The Battle of Midway
+1944: The Loop Master
+19XX: The War Against Destiny
+TwinBee
+Detana!! TwinBee
+Pop’n TwinBee
+Star Force
+Star Soldier
+Blazing Lazers
+Gun-Nac
+Zanac
+Aleste
+MUSHA
+Thunder Force III
+Thunder Force IV
+Thunder Force V
+Einhänder
+Gradius Gaiden
+Truxton
+Truxton II
+Vulgus
+Legendary Wings
+Commando
+Mercs
+Ikari Warriors
+Ikari Warriors II: Victory Road
+Ikari Warriors III
+Time Pilot
+Time Pilot ’84
+Gyruss
+Phoenix
+Pleiads
+Moon Cresta
+Terra Cresta
+Star Castle
+Berzerk
+Frenzy
+Sinistar
+Battlezone
+Tempest
+Tempest 2000
+Tempest 3000
+Warlords
+Breakout
+Arkanoid
+Arkanoid: Revenge of Doh
+Taito’s Cameltry
+Qix
+Klax
+Money Puzzle Exchanger
+Super Puzzle Fighter II Turbo
+Zoo Keeper
+Puzz Loop
+Mr. Driller
+Mr. Driller 2
+Mr. Driller G
+Pengo
+Marble Madness
+Paperboy
+Tapper
+Track & Field
+Hyper Sports
+Mike Tyson’s Punch-Out!!
+WWF WrestleFest
+WWF Superstars
+WWF WrestleMania
+WrestleMania: The Arcade Game
+WWF Royal Rumble
+WWF No Mercy
+WWF SmackDown!
+WWF SmackDown! 2: Know Your Role
+WWE SmackDown! Here Comes the Pain
+WWE SmackDown vs. Raw
+WWE SmackDown vs. Raw 2007
+WWE SmackDown vs. Raw 2008
+WWE SmackDown vs. Raw 2009
+WWE SmackDown vs. Raw 2010
+WWE SmackDown vs. Raw 2011
+WWE ’12
+WWE ’13
+WWE 2K14
+WWE 2K15
+WWE 2K16
+WWE 2K17
+WWE 2K18
+WWE 2K19
+WWE 2K20
+WWE 2K22
+WWE 2K23
+WWE 2K24
+WWE 2K25
+Fire Pro Wrestling
+Fire Pro Wrestling 2
+Fire Pro Wrestling D
+Fire Pro Wrestling Returns
+Fire Pro Wrestling World
+King of Fighters ’94
+The King of Fighters ’95
+The King of Fighters ’96
+The King of Fighters ’97
+The King of Fighters ’98
+The King of Fighters ’99
+The King of Fighters 2000
+The King of Fighters 2001
+The King of Fighters 2002
+The King of Fighters 2003
+The King of Fighters XI
+The King of Fighters XII
+The King of Fighters XIII
+The King of Fighters XIV
+The King of Fighters XV
+Fatal Fury: King of Fighters
+Fatal Fury 2
+Fatal Fury Special
+Fatal Fury 3: Road to the Final Victory
+Real Bout Fatal Fury
+Real Bout Fatal Fury 2
+Garou: Mark of the Wolves
+Art of Fighting
+Art of Fighting 2
+Art of Fighting 3
+Samurai Shodown
+Samurai Shodown II
+Samurai Shodown III
+Samurai Shodown IV
+Samurai Shodown V
+Samurai Shodown (2019)
+Last Blade
+The Last Blade 2
+Metal Slug
+Metal Slug 2
+Metal Slug X
+Metal Slug 3
+Metal Slug 4
+Metal Slug 5
+Metal Slug 6
+Metal Slug 7
+Metal Slug XX
+Shock Troopers
+Shock Troopers: 2nd Squad
+Twinkle Star Sprites
+Pulstar
+Blazing Star
+Neo Turf Masters
+Windjammers
+Windjammers 2
+Street Fighter
+Street Fighter II: Champion Edition
+Street Fighter II Turbo
+Super Street Fighter II
+Super Street Fighter II Turbo
+Street Fighter Alpha
+Street Fighter Alpha 2
+Street Fighter Alpha 3
+Street Fighter III: New Generation
+Street Fighter III: 2nd Impact
+Street Fighter III: 3rd Strike
+Street Fighter IV
+Super Street Fighter IV
+Ultra Street Fighter IV
+Street Fighter V
+Street Fighter 6
+Street Fighter EX
+Street Fighter EX2
+Street Fighter EX3
+Street Fighter X Tekken
+Capcom vs. SNK
+Capcom vs. SNK 2
+Marvel vs. Capcom
+Marvel vs. Capcom 2
+Marvel vs. Capcom 3
+Ultimate Marvel vs. Capcom 3
+Marvel vs. Capcom: Infinite
+Tatsunoko vs. Capcom
+Darkstalkers: The Night Warriors
+Night Warriors: Darkstalkers’ Revenge
+Vampire Savior
+JoJo’s Bizarre Adventure
+Rival Schools: United by Fate
+Project Justice
+Power Stone
+Power Stone 2
+Cyberbots: Full Metal Madness
+Star Gladiator
+Plasma Sword
+Bloody Roar
+Bloody Roar 2
+Bloody Roar 3
+Bloody Roar 4
+Tekken
+Tekken 2
+Tekken 3
+Tekken Tag Tournament
+Tekken 4
+Tekken 5
+Tekken 6
+Tekken Tag Tournament 2
+Tekken 7
+Tekken 8
+Soul Edge
+Soulcalibur
+Soulcalibur II
+Soulcalibur III
+Soulcalibur IV
+Soulcalibur V
+Soulcalibur VI
+Guilty Gear
+Guilty Gear X
+Guilty Gear XX
+Guilty Gear Xrd
+Guilty Gear Strive
+BlazBlue: Calamity Trigger
+BlazBlue: Continuum Shift
+BlazBlue: Chronophantasma
+BlazBlue: Central Fiction
+Under Night In-Birth
+Melty Blood
+Dragon Ball FighterZ
+Dragon Ball: Sparking! Zero
+Dragon Ball Z: Budokai
+Dragon Ball Z: Budokai 2
+Dragon Ball Z: Budokai 3
+Dragon Ball Z: Budokai Tenkaichi
+Dragon Ball Z: Budokai Tenkaichi 2
+Dragon Ball Z: Budokai Tenkaichi 3
+Dragon Ball Xenoverse
+Dragon Ball Xenoverse 2
+Dragon Ball Z: Kakarot
+Dragon Ball Advanced Adventure
+Dragon Ball: The Breakers
+Naruto: Ultimate Ninja
+Naruto: Ultimate Ninja 2
+Naruto: Ultimate Ninja 3
+Naruto: Ultimate Ninja 4
+Naruto Shippuden: Ultimate Ninja Storm
+Naruto Shippuden: Ultimate Ninja Storm 2
+Naruto Shippuden: Ultimate Ninja Storm 3
+Naruto Shippuden: Ultimate Ninja Storm 4
+Naruto x Boruto: Ultimate Ninja Storm Connections
+One Piece: Grand Battle!
+Bleach: Soul Resurrección
+My Hero One’s Justice
+My Hero One’s Justice 2
+JoJo’s Bizarre Adventure: All-Star Battle
+JoJo’s Bizarre Adventure: Eyes of Heaven
+Kill la Kill the Game: IF
+Demon Slayer: The Hinokami Chronicles
+Jujutsu Kaisen: Cursed Clash
+Pokémon Tournament
+Pokkén Tournament DX
+Super Smash Bros.
+Super Smash Bros. Melee
+Super Smash Bros. Brawl
+Super Smash Bros. for Nintendo 3DS
+Super Smash Bros. for Wii U
+Super Smash Bros. Ultimate
+Rivals of Aether
+Rivals of Aether II
+MultiVersus
+PlayStation All-Stars Battle Royale
+The King of Fighters All Star
+Power Rangers: Battle for the Grid
+Them’s Fightin’ Herds
+Skullgirls
+Skullgirls 2nd Encore
+Fight’N Rage
+River City Ransom
+River City Girls
+River City Girls 2
+Double Dragon
+Double Dragon II: The Revenge
+Double Dragon III: The Sacred Stones
+Double Dragon Neon
+Double Dragon Gaiden: Rise of the Dragons
+Final Fight
+Final Fight 2
+Final Fight 3
+Captain Commando
+Cadillacs and Dinosaurs
+The Punisher
+Knights of the Round
+The King of Dragons
+Dungeons & Dragons: Shadow over Mystara
+Dungeons & Dragons: Tower of Doom
+Alien vs. Predator
+Battletoads
+Battletoads in Battlemaniacs
+Battletoads/Double Dragon
+Battletoads (2020)
+Guardian Heroes
+The Ninja Warriors
+The Ninja Warriors Again
+Sengoku
+Sengoku 2
+Sengoku 3
+Undercover Cops
+The Simpsons Arcade Game
+Teenage Mutant Ninja Turtles
+Turtles in Time
+Teenage Mutant Ninja Turtles: The Hyperstone Heist
+Teenage Mutant Ninja Turtles: Shredder’s Revenge
+X-Men
+X-Men: The Arcade Game
+Spider-Man: The Arcade Game
+Spider-Man and Venom: Maximum Carnage
+Spider-Man
+Spider-Man 2
+Marvel’s Spider-Man
+Marvel’s Spider-Man: Miles Morales
+Marvel’s Spider-Man 2
+Batman: The Video Game
+Batman: Return of the Joker
+Batman: The Animated Series
+Batman: Arkham Asylum
+Batman: Arkham City
+Batman: Arkham Origins
+Batman: Arkham Knight
+Batman: Arkham Shadow
+Gotham Knights
+Suicide Squad: Kill the Justice League
+Injustice: Gods Among Us
+Injustice 2
+Superman 64
+The Adventures of Batman & Robin
+The Punisher (1993)
+X-Men: Mutant Apocalypse
+X-Men: Children of the Atom
+Marvel Super Heroes
+Marvel Super Heroes vs. Street Fighter
+Marvel Ultimate Alliance
+Marvel: Ultimate Alliance 2
+Marvel Ultimate Alliance 3
+X-Men Legends
+X-Men Legends II: Rise of Apocalypse
+Guardians of the Galaxy
+Marvel’s Midnight Suns
+Marvel Rivals
+The Incredible Hulk: Ultimate Destruction
+Hulk
+Captain America: Super Soldier
+Iron Man
+Iron Man 2
+Thor: God of Thunder
+Deadpool
+X-Men Origins: Wolverine
+Wolverine: Adamantium Rage
+Spider-Man: Web of Shadows
+Spider-Man: Shattered Dimensions
+Spider-Man: Edge of Time
+Spider-Man: Friend or Foe
+Spider-Man: The Movie
+Spider-Man 2: The Game
+Spider-Man: Miles Morales
+Transformers: The Game
+Transformers: War for Cybertron
+Transformers: Fall of Cybertron
+Transformers: Devastation
+Transformers: Battlegrounds
+Transformers: EarthSpark – Expedition
+Mighty Morphin Power Rangers: The Movie
+Power Rangers: Super Legends
+Power Rangers: Legacy Wars
+Power Rangers: Rita’s Rewind
+Teenage Mutant Ninja Turtles: Fall of the Foot Clan
+Teenage Mutant Ninja Turtles II: Back from the Sewers
+Teenage Mutant Ninja Turtles III: Radical Rescue
+Teenage Mutant Ninja Turtles: Tournament Fighters
+Teenage Mutant Ninja Turtles (2003)
+Teenage Mutant Ninja Turtles (2007)
+Teenage Mutant Ninja Turtles: Mutants in Manhattan
+Teenage Mutant Ninja Turtles: Splintered Fate
+The Simpsons: Bart vs. the Space Mutants
+The Simpsons: Bart vs. the World
+The Simpsons: Bart’s Nightmare
+South Park
+South Park: Chef’s Luv Shack
+South Park: Phone Destroyer
+Rick and Morty: Virtual Rick-ality
+Adventure Time: The Secret of the Nameless Kingdom
+Adventure Time: Pirates of the Enchiridion
+Adventure Time: Finn and Jake Investigations
+Steven Universe: Save the Light
+Regular Show: Mordecai and Rigby in 8-Bit Land
+Ben 10
+Ben 10: Protector of Earth
+Ben 10: Alien Force
+Ben 10: Ultimate Alien Cosmic Destruction
+Ben 10: Omniverse
+Ben 10: Power Trip
+Chowder
+Foster’s Home for Imaginary Friends
+Samurai Jack: Battle Through Time
+The Powerpuff Girls: Chemical X-Traction
+Dexter’s Laboratory: Robot Rampage
+Codename: Kids Next Door – Operation: V.I.D.E.O.G.A.M.E.
+Taz-Mania
+Taz in Escape from Mars
+Pinky and the Brain: The Master Plan
+Asterix
+Asterix & Obelix XXL
+Asterix & Obelix XXL 2
+Asterix & Obelix XXL 3
+Tintin: The Game
+The Adventures of Tintin: The Secret of the Unicorn
+Wallace & Gromit’s Grand Adventures
+Shaun the Sheep
+Chicken Run
+Wallace & Gromit: The Curse of the Were-Rabbit
+Flushed Away
+Over the Hedge
+Madagascar
+Madagascar: Escape 2 Africa
+Penguins of Madagascar
+Shrek
+Shrek 2
+Shrek the Third
+Shrek Forever After
+Kung Fu Panda
+Kung Fu Panda 2
+Kung Fu Panda: Showdown of Legendary Legends
+How to Train Your Dragon
+How to Train Your Dragon 2
+The Croods: Prehistoric Party!
+Ice Age
+Ice Age 2: The Meltdown
+Ice Age: Dawn of the Dinosaurs
+Ice Age: Continental Drift
+Rio
+Rio 2
+Despicable Me: The Game
+Minions Paradise
+The SpongeBob SquarePants Movie
+SpongeBob SquarePants: The Yellow Avenger
+SpongeBob SquarePants: Creature from the Krusty Krab
+SpongeBob SquarePants: Truth or Square
+SpongeBob SquarePants: Plankton’s Robotic Revenge
+SpongeBob SquarePants: Titans of the Tide
+SpongeBob SquarePants: The Patrick Star Game
+SpongeBob SquarePants: Battle for Bikini Bottom – Rehydrated
+Avatar: The Last Airbender
+Avatar: The Burning Earth
+Avatar: Into the Inferno
+The Legend of Korra
+The Legend of Korra (video game)
+Naruto: Rise of a Ninja
+Naruto: The Broken Bond
+One Piece: World Seeker
+One Piece Odyssey
+Attack on Titan
+Attack on Titan 2
+Attack on Titan: Wings of Freedom
+Digimon World
+Digimon World 2
+Digimon World 3
+Digimon World 4
+Digimon World: Next Order
+Digimon Story: Cyber Sleuth
+Digimon Story: Hacker’s Memory
+Digimon Survive
+Yu-Gi-Oh! Forbidden Memories
+Yu-Gi-Oh! The Duelists of the Roses
+Yu-Gi-Oh! The Falsebound Kingdom
+Yu-Gi-Oh! World Championship 2004
+Yu-Gi-Oh! The Eternal Duelist Soul
+Yu-Gi-Oh! Master Duel
+Yu-Gi-Oh! Duel Links
+Cardfight!! Vanguard Dear Days
+Pokémon TCG Online
+Pokémon TCG Live
+Magic: The Gathering Arena
+Magic: The Gathering Online
+Legends of Runeterra
+Gwent: The Witcher Card Game
+Marvel Snap
+Hand of Fate
+Hand of Fate 2
+Faeria
+Shadowverse
+Yu-Gi-Oh! Legacy of the Duelist
+Yu-Gi-Oh! Legacy of the Duelist: Link Evolution
+Duelyst
+Duelyst II
+Eternal Card Game
+The Elder Scrolls: Legends
+Might & Magic: Duel of Champions
+Culdcept
+Culdcept Revolt
+Dokapon Kingdom
+Fortune Street
+Itadaki Street DS
+Monopoly
+Monopoly Plus
+The Game of Life
+Clue
+Risk
+Risk: Global Domination
+Ticket to Ride
+Carcassonne
+Catan Universe
+Tabletop Simulator
+Tabletopia
+Board Game Arena
+Chessmaster
+Chess Ultra
+Fritz
+Chess.com
+Lichess
+Shogi Wars
+Clubhouse Games: 51 Worldwide Classics
+Wii Play
+Wii Party
+Wii Party U
+Mario Party Superstars
+Super Mario Party Jamboree
+Big Brain Academy
+Brain Age 2
+Brain Age: Concentration Training
+Dr Kawashima’s Brain Training
+Professor Layton and Pandora’s Box
+Professor Layton and the Lost Future
+Professor Layton and the Spectre’s Call
+Professor Layton and the Miracle Mask
+Professor Layton and the Azran Legacy
+Picross
+Picross 2
+Mario’s Picross
+Picross DS
+Picross 3D
+Picross 3D: Round 2
+Picross S
+Picross S2
+Picross S3
+Picross S4
+Picross S5
+Picross S6
+Picross S7
+Picross S8
+Picross S9
+Picross S10
+Picross S+
+Picross e
+Picross e2
+Picross e3
+Picross e4
+Picross e5
+Picross e6
+Picross e7
+Picross e8
+Picross Lord of the Nazarick
+Picross: The Legend of Zelda: Twilight Princess
+Picross: The Legend of Zelda: Twilight Princess Edition
+Picross: The Legend of Zelda
+Picross: The Legend of Zelda: Twilight Princess HD
+Picross: The Legend of Zelda: Breath of the Wild
+Picross: The Legend of Zelda: Tears of the Kingdom
+Sudoku
+Sudoku Gridmaster
+Sudoku by Nikoli
+Kakuro
+Slitherlink
+Minesweeper
+Microsoft Minesweeper
+Microsoft Solitaire
+Solitaire
+FreeCell
+Spider Solitaire
+Mahjong Titans
+Mahjong Soul
+Mahjong Fight Club
+Puyo Puyo Quest
+Tetris Worlds
+Tetris DX
+Tetris Plus 2
+Tetris the Absolute: The Grand Master 2
+Tetris: The Grand Master 3 – Terror-Instinct
+Tetris: The Grand Master 4 – Absolute Eye
+The New Tetris
+Magical Tetris Challenge
+Tetris Party
+Tetris Ultimate
+Tetris Axis
+Tetris Splash
+Tetris Evolution
+Tetris Online
+Tetris Friends
+Tetris Blitz
+Tetris Beat
+Tetris Forever
+Lumines Plus
+Meteos Wars
+Polarium
+Mr. Driller: Drill Land
+Mr. Driller A
+Mr. Driller: Drill Spirits
+Denki Blocks!
+Intelligent Qube
+Kurushi
+Devil Dice
+Bombastic
+Puyo Puyo Champions
+Puyo Puyo eSports
+Columns II
