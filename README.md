@@ -6,7 +6,7 @@ Norsk multiplayer-nettside for klasserommet med tre spillmoduser:
 | --- | --- | --- |
 | 🕵️ **Klassens mafia** | 5–15 | Hemmelige roller. Mafiaen eliminerer om natten, alle stemmer om dagen. |
 | 🥔 **Varm potet** | 2–15 | Send poteten videre før den eksploderer. Den som holder den, er ute – sistemann vinner. |
-| 🏁 **Siste svar vinner** | 2–15 | Fem runder med tilfeldige kategorier. Send inn ett unikt svar på 20 sekunder – det siste unike svaret gir ekstrapoeng. |
+| 🏁 **Siste svar vinner** | 2–15 | Fem runder med tilfeldige kategorier. Ett svar per runde – jo mer nisje, jo flere poeng. Siste unike svar gir 20 ekstra. |
 
 Bygget med Node.js, Express, EJS og Socket.IO. Alt lagres i minnet – ingen database.
 
@@ -42,7 +42,7 @@ All spilltilstand, alle stemmer, tidtakere og poeng ligger på serveren (`src/`)
 
 - **Klassens mafia:** vinnerlaget får 3 poeng, +1 til de som overlevde.
 - **Varm potet:** hver gang noen er ute, får alle som fortsatt er med +1. Vinneren får +3 ekstra.
-- **Siste svar vinner:** hvert unikt svar gir 2 poeng, og det siste unike svaret før tiden går ut gir 2 ekstra. Svar som er like etter at mellomrom er fjernet og store/små bokstaver ignoreres, avvises. Etter hver runde vurderer deltakerne svarene selv: et svar som flertallet av de andre mener ikke passer, gir 0 poeng (og ekstrapoengene går da til det siste godkjente svaret).
+- **Siste svar vinner:** reglene vises i 15 sekunder før start. Svar fra ordlisten (`src/games/wordpools.js`, 10 kategorier) gir 10 (vanlig), 50 (midt på treet) eller 75 (ganske nisje). Ett hemmelig, kjempe nisje svar per runde gir 100. Det siste unike svaret før tiden går ut gir +20. Svar som ikke står i ordlisten, vurderer spillerne selv: godkjent gir 10, underkjent 0. Like svar (uten mellomrom, uavhengig av store/små bokstaver, eller samme oppføring i ordlisten) avvises.
 
 Lobbyen viser totalpoeng for alle spill i rommet.
 
@@ -57,7 +57,7 @@ src/games/base.js      Felles fase- og tidtakerlogikk
 src/games/mafia.js     Klassens mafia
 src/games/hotPotato.js Varm potet
 src/games/lastAnswer.js Siste svar vinner
-src/games/categories.js Kategorier
+src/games/wordpools.js Kategorier og ordlister med nisjenivå
 views/                 EJS-maler (forside og rom)
 public/                CSS og klientskript
 test/                  Integrasjonstester

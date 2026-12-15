@@ -206,51 +206,88 @@ test('Varm potet: fungerer med 2 spillere', async () => {
   assert.ok(end.game.winnerName);
 });
 
-test('Siste svar vinner: unike svar, vurdering, ekstrapoeng og fem runder', async () => {
+test('Siste svar vinner: regler, nisjepoeng, vurdering, siste svar +20 og fem runder', async () => {
+  const { CATEGORIES } = require('../src/games/wordpools');
   const { host, players } = await makeRoom(3);
   const [p1, p2, p3] = players;
   await emit(host, 'room:setMode', { mode: 'siste-svar' });
   assert.equal((await emit(host, 'room:start')).ok, true);
 
-  const s = await waitFor(host, (st) => st.game && st.game.phase === 'svar');
-  assert.ok(s.game.category);
+  // Reglene vises først, med nedtelling.
+  const rules = await waitFor(host, (st) => st.game && st.game.phase === 'regler');
+  assert.ok(rules.game.endsAt, 'reglene har nedtelling');
+  assert.deepEqual(rules.game.rules.tiers, { normal: 10, mid: 50, niche: 75, jackpot: 100 });
+  assert.equal(rules.game.rules.lastBonus, 20);
+
+  const s = await waitFor(host, (st) => st.game.phase === 'svar');
+  const category = CATEGORIES.find((c) => c.name === s.game.category);
+  assert.ok(category, 'kategorien finnes i ordlistene');
+  const normal = category.tiers[10][0].split('|')[0];
+  const mid = category.tiers[50][0].split('|')[0];
   const answer = (p, text) => emit(p, 'game:action', { type: 'answer', data: { text } });
 
   assert.equal((await answer(p1, '   ')).ok, false, 'tomt svar avvises');
-  assert.equal((await answer(p1, 'Hvit hai')).ok, true);
-  const dupe = await answer(p2, ' hvitHAI ');
-  assert.equal(dupe.ok, false, 'likt svar uten mellomrom og store/små bokstaver avvises');
-  assert.equal((await answer(p1, 'Noe annet')).ok, false, 'bare ett svar per spiller');
+  assert.equal((await answer(p1, normal)).ok, true);
+  const dupe = await answer(p2, ` ${normal.toUpperCase()} `);
+  assert.equal(dupe.ok, false, 'likt svar avvises');
+  assert.equal((await answer(p2, mid)).ok, true);
 
-  // Svarene skal ikke vises mens runden pågår.
-  const mid = await waitFor(p3, (st) => st.game.answerCount === 1);
-  assert.equal(mid.game.answers.length, 0);
-  assert.ok(!JSON.stringify(mid.game).includes('Hvit hai'));
+  // Svarene skjules mens runden pågår.
+  const mid1 = await waitFor(p3, (st) => st.game.answerCount === 2);
+  assert.equal(mid1.game.answers.length, 0);
+  assert.equal(mid1.game.jackpot, null, 'jackpoten er hemmelig');
 
-  assert.equal((await answer(p2, 'Katt')).ok, true);
-  assert.equal((await answer(p3, 'Hund')).ok, true);
+  assert.equal((await answer(p3, 'Zzqx Blorpington')).ok, true);
 
-  // Alle har svart → vurdering med alle svarene i rekkefølge.
+  // Ukjent svar → vurdering. Svar fra ordlisten kan ikke underkjennes.
   const review = await waitFor(host, (st) => st.game.phase === 'vurdering');
-  assert.deepEqual(review.game.answers.map((a) => a.text), ['Hvit hai', 'Katt', 'Hund']);
-
-  const hundId = review.game.answers[2].id;
-  assert.equal((await emit(p3, 'game:action', { type: 'reject', data: { answerId: hundId } })).ok, false, 'kan ikke vurdere eget svar');
-  for (const p of [p1, p2]) assert.equal((await emit(p, 'game:action', { type: 'reject', data: { answerId: hundId } })).ok, true);
+  const known = review.game.answers.find((a) => a.known);
+  const unknown = review.game.answers.find((a) => !a.known);
+  assert.equal(unknown.text, 'Zzqx Blorpington');
+  assert.equal(review.game.answers[0].points, null, 'poeng vises først i resultatet');
+  assert.equal((await emit(p3, 'game:action', { type: 'reject', data: { answerId: known.id } })).ok, false);
+  for (const p of [p1, p2]) assert.equal((await emit(p, 'game:action', { type: 'reject', data: { answerId: unknown.id } })).ok, true);
   for (const p of players) await emit(p, 'game:action', { type: 'reviewDone' });
 
   const result = await waitFor(host, (st) => st.game.phase === 'resultat');
-  const byText = Object.fromEntries(result.game.answers.map((a) => [a.text, a]));
-  assert.equal(byText.Hund.status, 'underkjent');
-  assert.equal(byText.Hund.points, 0);
-  assert.equal(byText['Hvit hai'].points, 2);
-  assert.equal(byText.Katt.points, 4, 'siste godkjente svar får 2 ekstra');
-  assert.equal(byText.Katt.bonus, true);
+  const by = Object.fromEntries(result.game.answers.map((a) => [a.text, a]));
+  assert.equal(by[normal].points, 10);
+  assert.equal(by[normal].tier, 'normal');
+  assert.equal(by[mid].points, 50 + 20, 'siste godkjente svar får +20');
+  assert.equal(by[mid].bonus, true);
+  assert.equal(by['Zzqx Blorpington'].points, 0);
+  assert.ok(result.game.jackpot, 'jackpoten avsløres etter runden');
 
-  const end = await waitFor(host, (st) => st.game.phase === 'slutt', 60000);
+  const end = await waitFor(host, (st) => st.game.phase === 'slutt', 90000);
   assert.equal(end.game.history.length, 5, 'fem runder');
   assert.equal(new Set(end.game.history.map((r) => r.category)).size, 5, 'ulike kategorier');
-  assert.equal(end.game.scores.length, 3);
+});
+
+test('Siste svar vinner: bare ett jackpot-svar gir 100, de andre kandidatene 75', () => {
+  const { LastAnswerGame } = require('../src/games/lastAnswer');
+  const ctx = {
+    nameOf: (id) => id,
+    hasPlayer: () => true,
+    isConnected: () => true,
+    isHost: () => false,
+    update: () => {},
+    onFinished: () => {},
+  };
+  const game = new LastAnswerGame(ctx);
+  game.start(['a', 'b']);
+  game.destroy(); // ingen tidtakere i denne testen
+  game.nextRound();
+  game.phase = 'svar';
+  const other = game.category.jackpot
+    .map((raw) => raw.split('|')[0])
+    .find((name) => name !== game.jackpot.display);
+  game.handleAction('a', 'answer', { text: game.jackpot.display });
+  game.handleAction('b', 'answer', { text: other });
+  const [a, b] = game.answers;
+  assert.equal(a.tier, 'jackpot');
+  assert.equal(a.points, 100);
+  assert.equal(b.tier, 'niche');
+  assert.equal(b.points, 75 + 20, 'annen kandidat teller som ganske nisje, og var siste svar');
 });
 
 test('vertsbytte og sletting av tomme rom', async () => {

@@ -29,7 +29,7 @@
       slutt: '🏁 Spillet er over',
     },
     'varm-potet': { klar: 'Gjør deg klar', spill: '🔥 Poteten brenner!', rundeslutt: '💥 Noen er ute', slutt: '🏁 Spillet er over' },
-    'siste-svar': { klar: 'Gjør deg klar', svar: '✍️ Send inn svar', vurdering: '🧐 Vurdering', resultat: '⭐ Resultat', slutt: '🏁 Spillet er over' },
+    'siste-svar': { regler: '📜 Regler', klar: 'Gjør deg klar', svar: '✍️ Send inn svar', vurdering: '🧐 Vurdering', resultat: '⭐ Resultat', slutt: '🏁 Spillet er over' },
   };
 
   /* ---------- Tilkobling ---------- */
@@ -413,7 +413,7 @@
     const mode = state.modes.find((m) => m.id === g.mode);
     let round = null;
     if (g.mode === 'mafia' && g.day > 0) round = `Dag ${g.day}`;
-    if (g.round) round = g.rounds ? `Runde ${g.round} av ${g.rounds}` : `Runde ${g.round} · ${g.aliveCount} igjen`;
+    if (g.round && g.phase !== 'regler') round = g.rounds ? `Runde ${g.round} av ${g.rounds}` : `Runde ${g.round} · ${g.aliveCount} igjen`;
 
     const status = h(
       'div',
@@ -816,20 +816,26 @@
 
   /* ---------- Siste svar vinner ---------- */
 
+  const TIER_CLASS = { normal: 'tier-normal', mid: 'tier-mid', niche: 'tier-niche', jackpot: 'tier-jackpot', unknown: 'tier-unknown', rejected: 'tier-rejected' };
+
+  function lastCategoryCard(g) {
+    return h(
+      'div',
+      { class: 'card category-card' },
+      h('div', { class: 'muted small' }, `Runde ${g.round} av ${g.rounds} · Kategori`),
+      h('div', { class: 'category' }, `${g.categoryEmoji || ''} ${g.category || ''}`)
+    );
+  }
+
   function renderLastAnswer(g) {
     const parts = [];
-    if (g.phase !== 'slutt') parts.push(categoryCard(g));
+    if (g.phase === 'regler') return h('div', { class: 'stack' }, rulesCard(g));
+    if (g.phase !== 'slutt') parts.push(lastCategoryCard(g));
     if (!g.you.participant && g.phase !== 'slutt') parts.push(h('div', { class: 'card notice' }, '👀 Du ser på som tilskuer. Du blir med i neste spill.'));
 
     switch (g.phase) {
       case 'klar':
-        parts.push(
-          card(
-            'Gjør deg klar!',
-            h('p', null, `Du får ${g.rules.answerSeconds} sekunder til å sende inn ett svar som passer i kategorien.`),
-            h('p', { class: 'muted' }, `Unike svar gir ${g.rules.answerPoints} poeng. Det siste unike svaret før tiden går ut gir ${g.rules.lastBonus} ekstra.`)
-          )
-        );
+        parts.push(card('Gjør deg klar!', h('p', null, `Tenk på noe nisje i kategorien – ${g.rules.answerSeconds} sekunder starter snart.`)));
         break;
       case 'svar':
         parts.push(answerPanel(g));
@@ -844,10 +850,55 @@
         parts.push(winnerBanner(g), scoreboard(g, 'Samlet poengtavle'), historyCard(g));
         break;
     }
-    if (g.phase !== 'slutt') {
-      parts.push(h('p', { class: 'muted small center' }, `+${g.rules.answerPoints} per unikt svar · +${g.rules.lastBonus} for siste unike svar · ${g.rounds} runder`));
-    }
+    if (g.phase !== 'slutt') parts.push(tierLegend(g));
     return h('div', { class: 'stack' }, parts);
+  }
+
+  function tierLegend(g) {
+    const t = g.rules.tiers;
+    return h(
+      'div',
+      { class: 'tier-legend' },
+      h('span', { class: 'tier-badge tier-normal' }, `Vanlig ${t.normal}`),
+      h('span', { class: 'tier-badge tier-mid' }, `Midt på treet ${t.mid}`),
+      h('span', { class: 'tier-badge tier-niche' }, `Ganske nisje ${t.niche}`),
+      h('span', { class: 'tier-badge tier-jackpot' }, `💎 Jackpot ${t.jackpot}`),
+      h('span', { class: 'tier-badge tier-bonus' }, `⭐ Siste unike +${g.rules.lastBonus}`)
+    );
+  }
+
+  function rulesCard(g) {
+    const r = g.rules;
+    return h(
+      'div',
+      { class: 'card rules-card' },
+      h('div', { class: 'banner-emoji' }, '📜'),
+      h('h2', null, 'Slik spiller du Siste svar vinner'),
+      h(
+        'ol',
+        { class: 'rules-list' },
+        h('li', null, `Det blir ${r.rounds} runder, hver med en tilfeldig kategori.`),
+        h('li', null, `Du har ${r.answerSeconds} sekunder på å sende inn `, h('strong', null, 'ett'), ' svar.'),
+        h('li', null, 'Tomme svar og svar som noen allerede har sendt inn, blir avvist – da må du finne på noe annet.'),
+        h('li', null, 'Jo mer nisje svaret er, jo flere poeng:')
+      ),
+      h(
+        'div',
+        { class: 'rules-tiers' },
+        h('div', { class: 'tier-badge tier-normal' }, h('strong', null, `${r.tiers.normal} p`), ' Vanlig – det de fleste kommer på'),
+        h('div', { class: 'tier-badge tier-mid' }, h('strong', null, `${r.tiers.mid} p`), ' Midt på treet'),
+        h('div', { class: 'tier-badge tier-niche' }, h('strong', null, `${r.tiers.niche} p`), ' Ganske nisje'),
+        h('div', { class: 'tier-badge tier-jackpot' }, h('strong', null, `${r.tiers.jackpot} p`), ' 💎 Jackpot – ett hemmelig, kjempe nisje svar per runde')
+      ),
+      h(
+        'ol',
+        { class: 'rules-list', start: '5' },
+        h('li', null, h('strong', null, `Siste unike svar før tiden går ut gir +${r.lastBonus} ekstra.`), ' Vent for lenge, så rekker du det ikke!'),
+        h('li', null, `Svar som ikke står i ordlisten, vurderer dere selv. Godkjente svar gir ${r.unknownPoints} poeng, underkjente gir 0.`),
+        h('li', null, 'Svarene og jackpoten avsløres etter hver runde. Flest poeng etter fem runder vinner!')
+      ),
+      h('p', { class: 'muted small' }, `Mulige kategorier: ${r.categories.join(' · ')}`)
+    );
   }
 
   function answeredChips(g) {
@@ -868,7 +919,7 @@
         h('div', { class: 'answer-sent' }, g.you.answer),
         progress,
         answeredChips(g),
-        h('p', { class: 'muted small' }, 'Alle svarene vises når tiden er ute.')
+        h('p', { class: 'muted small' }, 'Svarene og poengene vises når tiden er ute.')
       );
     }
     const inputId = `svar-${g.round}`;
@@ -888,7 +939,7 @@
       'div',
       { class: 'card holder-card' },
       h('h2', null, '✍️ Skriv svaret ditt'),
-      h('p', { class: 'muted' }, 'Du kan sende inn ett svar. Har noen allerede sendt inn det samme, må du finne på noe annet. Vil du ha bonusen, må du være sist – men før tiden går ut!'),
+      h('p', { class: 'muted' }, `Ett svar. Jo mer nisje, jo flere poeng – og siste unike svar gir +${g.rules.lastBonus}!`),
       h(
         'form',
         { class: 'answer-form', onsubmit: (e) => { e.preventDefault(); send(); } },
@@ -901,33 +952,39 @@
   }
 
   function reviewPanel(g) {
-    const list = h(
-      'ul',
-      { class: 'answers' },
-      g.answers.map((a) => {
-        const own = a.playerId === state.you;
-        const canVote = g.you.participant && !own;
-        const flagged = a.rejections >= a.need;
-        return h(
-          'li',
-          { class: cls('answer', flagged && 'rejected') },
-          h('span', { class: 'rank' }, `${a.order}.`),
-          h('span', { class: 'answer-text' }, a.text),
-          h('span', { class: 'muted small' }, own ? `${a.name} (deg)` : a.name),
-          flagged && h('span', { class: 'tag tag-dead' }, 'Underkjennes'),
-          canVote
-            ? h('button', { class: cls('btn btn-small reject-btn', a.youRejected && 'active'), onclick: () => act('reject', { answerId: a.id }) }, `👎 Passer ikke ${a.rejections}/${a.need}`)
-            : h('span', { class: 'muted small reject-btn' }, `👎 ${a.rejections}/${a.need}`)
-        );
-      })
-    );
+    const unknown = g.answers.filter((a) => !a.known);
+    const known = g.answers.filter((a) => a.known);
     const done = g.reviewDoneIds.length;
     return h(
       'div',
       { class: 'card' },
-      h('h2', null, '🧐 Passer svarene i kategorien?'),
-      h('p', { class: 'muted' }, 'Trykk «Passer ikke» på svar som ikke hører hjemme i kategorien. Et svar underkjennes hvis flertallet av de andre er enige. Tallet foran viser rekkefølgen svarene kom inn i.'),
-      list,
+      h('h2', null, '🧐 Passer disse svarene?'),
+      h('p', { class: 'muted' }, `Disse svarene står ikke i ordlisten. Trykk «Passer ikke» hvis svaret ikke hører hjemme i kategorien. Flertallet av de andre bestemmer. Godkjent gir ${g.rules.unknownPoints} poeng.`),
+      h(
+        'ul',
+        { class: 'answers' },
+        unknown.map((a) => {
+          const own = a.playerId === state.you;
+          const flagged = a.rejections >= a.need;
+          return h(
+            'li',
+            { class: cls('answer', flagged && 'rejected') },
+            h('span', { class: 'rank' }, `${a.order}.`),
+            h('span', { class: 'answer-text' }, a.text),
+            h('span', { class: 'muted small' }, own ? `${a.name} (deg)` : a.name),
+            flagged && h('span', { class: 'tag tag-dead' }, 'Underkjennes'),
+            g.you.participant && !own
+              ? h('button', { class: cls('btn btn-small reject-btn', a.youRejected && 'active'), onclick: () => act('reject', { answerId: a.id }) }, `👎 Passer ikke ${a.rejections}/${a.need}`)
+              : h('span', { class: 'muted small reject-btn' }, `👎 ${a.rejections}/${a.need}`)
+          );
+        })
+      ),
+      known.length > 0 &&
+        h(
+          'p',
+          { class: 'muted small' },
+          `✓ Allerede godkjent fra ordlisten: ${known.map((a) => `${a.text} (${a.name})`).join(', ')}`
+        ),
       g.you.participant &&
         h(
           'div',
@@ -940,27 +997,44 @@
   }
 
   function resultPanel(g) {
+    const labels = g.rules.tierLabels;
     const bonus = g.answers.find((a) => a.bonus);
+    const jackpotWinners = g.answers.filter((a) => a.tier === 'jackpot');
     const rows = g.answers.map((a) =>
       h(
         'li',
-        { class: cls('answer', a.status === 'underkjent' && 'rejected', a.bonus && 'bonus') },
+        { class: cls('answer', a.tier === 'rejected' && 'rejected', a.tier === 'jackpot' && 'jackpot', a.bonus && 'bonus') },
         h('span', { class: 'rank' }, `${a.order}.`),
-        h('span', { class: 'answer-text' }, a.text),
-        h('span', { class: 'muted small' }, a.name),
-        a.status === 'underkjent' && h('span', { class: 'tag tag-dead' }, 'Underkjent'),
-        a.bonus && h('span', { class: 'tag tag-hot' }, '⭐ Siste unike svar'),
+        h(
+          'span',
+          { class: 'answer-main' },
+          h('span', { class: 'answer-text' }, a.text),
+          h('span', { class: 'muted small' }, a.matched && a.matched.toLowerCase() !== a.text.toLowerCase() ? `${a.name} · tolket som ${a.matched}` : a.name)
+        ),
+        a.tier === 'rejected'
+          ? h('span', { class: 'tier-badge tier-rejected' }, 'Underkjent')
+          : h('span', { class: cls('tier-badge', TIER_CLASS[a.tier]) }, a.tier === 'jackpot' ? '💎 Jackpot' : labels[a.tier]),
+        a.bonus && h('span', { class: 'tier-badge tier-bonus' }, `⭐ Siste +${g.rules.lastBonus}`),
         h('span', { class: 'answer-points' }, `+${a.points}`)
       )
     );
     return h(
       'div',
       { class: 'stack' },
+      jackpotWinners.length
+        ? h(
+            'div',
+            { class: 'card banner banner-jackpot' },
+            h('div', { class: 'banner-emoji' }, '💎'),
+            h('h2', null, `JACKPOT! ${jackpotWinners.map((a) => a.name).join(' og ')} fant ${g.jackpot}!`),
+            h('p', null, `+${g.rules.tiers.jackpot} poeng`)
+          )
+        : h('div', { class: 'card jackpot-reveal' }, h('span', { class: 'muted' }, '💎 Jackpot-svaret denne runden var: '), h('strong', null, g.jackpot || '–')),
       h(
         'div',
         { class: cls('card banner', bonus ? 'banner-win' : 'banner-calm') },
         h('div', { class: 'banner-emoji' }, '⭐'),
-        h('h2', null, bonus ? (bonus.playerId === state.you ? 'Du fikk ekstrapoengene!' : `${bonus.name} fikk ekstrapoengene!`) : 'Ingen fikk ekstrapoeng denne runden.'),
+        h('h2', null, bonus ? (bonus.playerId === state.you ? 'Du fikk ekstrapoengene for siste svar!' : `${bonus.name} fikk ekstrapoengene for siste svar!`) : 'Ingen fikk ekstrapoeng denne runden.'),
         bonus && h('p', null, `«${bonus.text}» var det siste unike svaret før tiden gikk ut (+${g.rules.lastBonus}).`)
       ),
       card(`Svarene i runde ${g.round}`, rows.length ? h('ul', { class: 'answers' }, rows) : h('p', { class: 'muted' }, 'Ingen svarte denne runden.')),
@@ -980,7 +1054,7 @@
             'li',
             null,
             h('strong', null, `${r.round}. ${r.category}`),
-            ` – ${r.answers.length} svar · ekstrapoeng: ${r.bonusPlayerId ? nameOf(r.bonusPlayerId) : 'ingen'}`
+            ` – jackpot: ${r.jackpot}${r.jackpotFoundBy.length ? ` (funnet av ${r.jackpotFoundBy.join(', ')})` : ''} · siste svar: ${r.bonusPlayerId ? nameOf(r.bonusPlayerId) : 'ingen'}`
           )
         )
       )
