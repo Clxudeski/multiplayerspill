@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="no">
+<head>
+  <%- include('partials/head', { title: 'Klassespill – spill sammen i klassen' }) %>
+</head>
+<body class="home">
+  <main class="home-wrap">
+    <header class="hero">
+      <div class="hero-logo" aria-hidden="true">🎲</div>
+      <h1>Klassespill</h1>
+      <p class="lead">Lag et rom, del koden og spill sammen – rett i nettleseren på mobil eller PC.</p>
+    </header>
+
+    <% if (error) { %>
+      <div class="alert" role="alert"><%= error %></div>
+    <% } %>
+    <div class="alert" id="form-error" role="alert" hidden></div>
+
+    <section class="home-grid">
+      <form class="card form-card" id="create-form" autocomplete="off">
+        <h2>Opprett rom</h2>
+        <p class="muted">Du blir vert og velger spill.</p>
+        <label for="create-name">Ditt navn</label>
+        <input id="create-name" name="name" maxlength="<%= nameMax %>" placeholder="F.eks. Ingrid" required>
+        <button class="btn btn-primary btn-block" type="submit">Opprett rom</button>
+      </form>
+
+      <form class="card form-card" id="join-form" autocomplete="off">
+        <h2>Bli med</h2>
+        <p class="muted">Skriv inn romkoden du har fått.</p>
+        <label for="join-code">Romkode</label>
+        <input id="join-code" name="code" class="code-input" maxlength="<%= codeLength %>" placeholder="ABCD"
+               value="<%= prefillCode %>" autocapitalize="characters" spellcheck="false" required>
+        <label for="join-name">Ditt navn</label>
+        <input id="join-name" name="name" maxlength="<%= nameMax %>" placeholder="F.eks. Ali" required>
+        <button class="btn btn-secondary btn-block" type="submit">Bli med</button>
+      </form>
+    </section>
+
+    <section class="modes-info">
+      <h2>Spillmoduser</h2>
+      <div class="mode-cards">
+        <% modes.forEach(function (m) { %>
+          <article class="card mode-info">
+            <div class="mode-emoji" aria-hidden="true"><%= m.emoji %></div>
+            <h3><%= m.title %></h3>
+            <p><%= m.description %></p>
+            <p class="muted small"><%= m.minPlayers %>–<%= m.maxPlayers %> spillere</p>
+          </article>
+        <% }) %>
+      </div>
+      <p class="muted small center">Opptil <%= maxPlayers %> spillere per rom.</p>
+    </section>
+  </main>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/js/shared.js"></script>
+  <script src="/js/home.js"></script>
+</body>
+</html>

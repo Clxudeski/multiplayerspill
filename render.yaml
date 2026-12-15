@@ -1,0 +1,12 @@
+# Render Blueprint: én alltid-på Node-server (Socket.IO trenger en server som holder rommene i minnet).
+services:
+  - type: web
+    name: klassespill
+    runtime: node
+    plan: free
+    buildCommand: npm ci --omit=dev
+    startCommand: npm start
+    healthCheckPath: /helse
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
